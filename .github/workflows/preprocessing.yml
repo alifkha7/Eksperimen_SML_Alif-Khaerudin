@@ -1,0 +1,37 @@
+name: Data Preprocessing Automation
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+jobs:
+  preprocess:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install pandas numpy scikit-learn
+
+    - name: Run preprocessing script
+      run: |
+        python preprocessing/automate_Alif-Khaerudin.py --input customer_churn_raw.csv --output-dir preprocessing/customer_churn_preprocessing
+
+    - name: Commit and push changes
+      run: |
+        git config --local user.email "[EMAIL_ADDRESS]"
+        git config --local user.name "alifkha7"
+        git add preprocessing/customer_churn_preprocessing/
+        git diff-index --quiet HEAD || (git commit -m "chore: auto-preprocess latest data" && git push)

@@ -1,0 +1,1001 @@
+CustomerID,Gender,SeniorCitizen,Partner,Dependents,Tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+0001-ABCDE,Male,0,No,Yes,57,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer,81.64,4648.62,No
+0002-ABCDE,Female,0,No,Yes,7,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,No,Credit card,77.3,531.3,Yes
+0003-ABCDE,Male,0,No,No,56,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer,53.78,3001.85,No
+0004-ABCDE,Male,1,No,Yes,67,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,66.74,4466.37,Yes
+0005-ABCDE,Male,0,Yes,Yes,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,78.28,1262.22,No
+0006-ABCDE,Female,0,Yes,No,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,65.73,3344.78,Yes
+0007-ABCDE,Male,1,No,Yes,12,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Mailed check,88.43,1068.32,Yes
+0008-ABCDE,Male,1,Yes,No,53,Yes,No,Fiber optic,No,No,No,Yes,No,No,One year,Yes,Credit card,61.84,3273.44,Yes
+0009-ABCDE,Male,1,No,Yes,5,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,38.58,197.2,No
+0010-ABCDE,Female,0,Yes,Yes,27,No,No phone service,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,No,Mailed check,39.75,1076.58,No
+0011-ABCDE,Male,0,No,Yes,12,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Credit card,18.83,233.36,Yes
+0012-ABCDE,Male,0,No,Yes,17,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer,48.5,823.1,Yes
+0013-ABCDE,Male,1,Yes,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,93.52,567.48,Yes
+0014-ABCDE,Male,1,Yes,Yes,5,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,No,Bank transfer,98.06, ,No
+0015-ABCDE,Female,0,No,Yes,57,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,38.6,2193.86,Yes
+0016-ABCDE,Male,0,No,Yes,28,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Mailed check,114.63,3217.08,Yes
+0017-ABCDE,Female,0,Yes,Yes,69,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,68.74,4742.6,No
+0018-ABCDE,Female,1,Yes,No,59,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,110.41,6512.09,No
+0019-ABCDE,Female,1,No,Yes,33,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer,89.28,2943.51,No
+0020-ABCDE,Male,0,Yes,Yes,62,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,One year,Yes,Credit card,90.85,5642.56,No
+0021-ABCDE,Female,0,No,No,50,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,26.8,1332.3,No
+0022-ABCDE,Male,0,No,Yes,19,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer,40.36,757.87,Yes
+0023-ABCDE,Female,1,No,No,69,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,One year,No,Credit card,19.14,1312.77,No
+0024-ABCDE,Female,1,No,Yes,66,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,90.22,5963.34,No
+0025-ABCDE,Female,1,Yes,Yes,47,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,One year,Yes,Mailed check,52.87,2478.12,No
+0026-ABCDE,Female,0,Yes,Yes,39,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,97.31,3795.4,No
+0027-ABCDE,Female,0,Yes,No,68,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,52.31,3551.51,Yes
+0028-ABCDE,Female,0,Yes,No,33,No,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,No,Mailed check,100.59,3315.66,Yes
+0029-ABCDE,Female,0,Yes,Yes,13,Yes,No,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Credit card,31.39,411.2,Yes
+0030-ABCDE,Female,1,Yes,Yes,54,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Credit card,35.67,1931.98,Yes
+0031-ABCDE,Male,1,Yes,Yes,7,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,52.51,363.38,Yes
+0032-ABCDE,Male,1,No,Yes,14,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,59.3,838.92,No
+0033-ABCDE,Female,1,Yes,Yes,19,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Bank transfer,53.29,1003.35,Yes
+0034-ABCDE,Female,0,Yes,No,54,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer,95.0,5136.02,No
+0035-ABCDE,Female,0,No,Yes,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,27.99,568.19,No
+0036-ABCDE,Male,1,Yes,Yes,29,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Mailed check,53.55,1544.95,Yes
+0037-ABCDE,Female,1,Yes,Yes,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card,102.39,2462.93,Yes
+0038-ABCDE,Male,0,No,Yes,63,No,No phone service,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,24.96,1565.93,No
+0039-ABCDE,Male,0,Yes,Yes,57,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,No,Electronic check,112.96,6440.59,No
+0040-ABCDE,Male,0,Yes,Yes,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,117.37,942.37,No
+0041-ABCDE,Male,1,Yes,No,62,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Electronic check,27.15,1674.56,No
+0042-ABCDE,Male,0,No,Yes,29,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card,47.52,1384.36,No
+0043-ABCDE,Female,0,Yes,Yes,17,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,No,Electronic check,55.68,956.03,No
+0044-ABCDE,Female,0,Yes,Yes,66,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,96.28,6362.27,No
+0045-ABCDE,Female,0,No,No,6,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer,78.14,473.99,No
+0046-ABCDE,Female,0,Yes,No,58,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card,83.01,4806.98,No
+0047-ABCDE,Female,0,No,Yes,69,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,94.38,6509.36,Yes
+0048-ABCDE,Male,0,No,No,28,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check,30.11,848.24,No
+0049-ABCDE,Female,0,Yes,Yes,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,101.99,6313.68,No
+0050-ABCDE,Female,0,No,Yes,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer,89.16,3664.33,No
+0051-ABCDE,Male,0,No,Yes,69,Yes,No,DSL,No,No,No,No,Yes,No,One year,Yes,Bank transfer,76.27,5255.23,Yes
+0052-ABCDE,Female,1,Yes,Yes,41,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Bank transfer,107.67,4404.89,Yes
+0053-ABCDE,Male,0,No,Yes,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,88.63,4345.46,Yes
+0054-ABCDE,Female,0,No,No,49,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer,38.52,1885.44,No
+0055-ABCDE,Male,1,Yes,No,71,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,61.44,4364.73,Yes
+0056-ABCDE,Female,0,Yes,Yes,3,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer,67.9,212.44,No
+0057-ABCDE,Female,0,Yes,Yes,10,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Credit card,23.8,236.53,Yes
+0058-ABCDE,Male,0,No,Yes,35,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Mailed check,114.19,4003.78,Yes
+0059-ABCDE,Male,0,Yes,Yes,2,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Mailed check,31.17,56.67,Yes
+0060-ABCDE,Male,0,No,Yes,24,No,No phone service,Fiber optic,Yes,No,No,Yes,No,No,Two year,No,Electronic check,88.34,2110.16,No
+0061-ABCDE,Male,0,No,Yes,38,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Bank transfer,69.13,2619.16,Yes
+0062-ABCDE,Male,0,No,Yes,22,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer,20.83,454.22,No
+0063-ABCDE,Male,0,No,No,26,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,111.19,2888.9,Yes
+0064-ABCDE,Male,0,No,Yes,43,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,103.86,4457.09,Yes
+0065-ABCDE,Male,0,No,Yes,55,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,70.94,3901.68,Yes
+0066-ABCDE,Female,0,No,No,39,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card,41.26,1605.06,Yes
+0067-ABCDE,Female,0,Yes,Yes,29,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,30.47,891.54,Yes
+0068-ABCDE,Male,0,Yes,Yes,20,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,One year,Yes,Mailed check,54.77,1087.83,No
+0069-ABCDE,Female,1,No,Yes,41,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Bank transfer,43.92,1810.22,Yes
+0070-ABCDE,Female,0,No,Yes,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer,69.17,3733.53,No
+0071-ABCDE,Female,0,Yes,No,20,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Credit card,115.37,2312.53,Yes
+0072-ABCDE,Female,0,No,Yes,19,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer,76.03,1444.13,No
+0073-ABCDE,Male,0,Yes,Yes,66,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,One year,No,Credit card,107.69,7097.76,Yes
+0074-ABCDE,Female,0,Yes,No,30,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,83.66,2511.87,Yes
+0075-ABCDE,Male,1,Yes,No,53,Yes,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer,66.01,3506.92,No
+0076-ABCDE,Female,1,No,No,34,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Mailed check,104.14,3550.54,No
+0077-ABCDE,Female,0,No,Yes,22,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,No,Mailed check,65.62,1453.6,Yes
+0078-ABCDE,Female,1,Yes,Yes,67,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,105.55,7078.69,No
+0079-ABCDE,Male,0,Yes,No,6,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Two year,No,Mailed check,47.55,279.92,No
+0080-ABCDE,Female,0,Yes,No,27,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,31.2,851.99,Yes
+0081-ABCDE,Male,0,Yes,Yes,10,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,One year,No,Mailed check,104.21,1049.52,No
+0082-ABCDE,Female,1,Yes,Yes,48,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Two year,Yes,Electronic check,77.29, ,No
+0083-ABCDE,Male,0,No,Yes,70,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Mailed check,107.6,7531.32,No
+0084-ABCDE,Female,0,Yes,No,59,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer,112.5,6641.3,No
+0085-ABCDE,Male,0,No,Yes,59,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,23.64,1386.31,No
+0086-ABCDE,Male,0,Yes,Yes,2,Yes,No,DSL,Yes,Yes,No,No,No,No,Two year,Yes,Bank transfer,68.6,134.96,Yes
+0087-ABCDE,Female,0,No,Yes,29,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,55.93,1627.81,No
+0088-ABCDE,Male,0,No,Yes,68,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,81.15,5510.07,Yes
+0089-ABCDE,Female,0,No,No,65,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,98.01,6362.47,Yes
+0090-ABCDE,Female,0,No,Yes,26,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card,46.45,1202.49,Yes
+0091-ABCDE,Female,0,No,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,74.21,750.59,Yes
+0092-ABCDE,Female,0,No,No,53,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,89.48,4739.12,No
+0093-ABCDE,Female,0,Yes,Yes,59,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,31.76,1874.82,Yes
+0094-ABCDE,Female,0,No,Yes,22,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,No,Electronic check,100.06,2211.19,No
+0095-ABCDE,Female,1,Yes,Yes,51,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Electronic check,79.16,4028.15,Yes
+0096-ABCDE,Female,0,No,No,48,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,One year,No,Credit card,113.68,5463.28,Yes
+0097-ABCDE,Female,0,No,Yes,21,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check,52.37,1103.34,No
+0098-ABCDE,Female,0,Yes,Yes,22,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Two year,No,Electronic check,29.12,640.86,No
+0099-ABCDE,Female,0,No,No,30,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,One year,No,Credit card,69.15,2083.86,Yes
+0100-ABCDE,Male,0,Yes,Yes,25,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card,26.87,667.95,Yes
+0101-ABCDE,Male,0,Yes,No,28,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer,115.69,3240.28,No
+0102-ABCDE,Female,0,Yes,Yes,65,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card,22.14,1446.66,Yes
+0103-ABCDE,Female,0,Yes,Yes,45,Yes,Yes,DSL,No,Yes,Yes,No,No,No,One year,No,Mailed check,93.98,4224.25,No
+0104-ABCDE,Female,0,No,Yes,68,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card,71.02,4821.26,No
+0105-ABCDE,Female,0,No,No,7,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,55.3,384.84,Yes
+0106-ABCDE,Female,0,Yes,Yes,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,24.87,1211.79,No
+0107-ABCDE,Female,0,No,No,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,80.78,725.97,Yes
+0108-ABCDE,Female,0,No,No,36,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,77.06,2773.52,No
+0109-ABCDE,Female,0,Yes,Yes,1,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Bank transfer,46.48,46.48,No
+0110-ABCDE,Male,0,No,No,10,Yes,Yes,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Electronic check,109.73, ,No
+0111-ABCDE,Female,0,Yes,Yes,36,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,48.81,1749.3,No
+0112-ABCDE,Male,0,Yes,Yes,46,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,63.45,2920.49,No
+0113-ABCDE,Female,0,No,Yes,32,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check,72.9,2326.3,Yes
+0114-ABCDE,Female,0,No,No,32,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,28.32,915.18,No
+0115-ABCDE,Male,1,No,Yes,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,111.93,664.69,Yes
+0116-ABCDE,Female,1,Yes,Yes,48,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card,55.89,2673.48,No
+0117-ABCDE,Male,0,Yes,Yes,38,No,No phone service,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,26.37,992.15,Yes
+0118-ABCDE,Female,0,No,Yes,17,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,57.17,968.04,Yes
+0119-ABCDE,Female,1,No,Yes,27,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,78.57,2117.73,No
+0120-ABCDE,Male,0,No,No,54,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Two year,Yes,Credit card,69.87,3764.58,No
+0121-ABCDE,Female,0,No,No,50,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer,88.05,4407.97,Yes
+0122-ABCDE,Male,0,Yes,Yes,35,Yes,No,DSL,No,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,23.83,842.61,No
+0123-ABCDE,Female,0,No,No,25,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,No,Mailed check,46.85,1178.65,Yes
+0124-ABCDE,Male,0,Yes,Yes,28,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,100.58,2825.82,Yes
+0125-ABCDE,Male,0,Yes,No,15,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card,26.28,390.78,No
+0126-ABCDE,Female,0,No,Yes,4,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,104.23,423.87,Yes
+0127-ABCDE,Female,0,No,Yes,27,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,No,Bank transfer,27.49,744.72,No
+0128-ABCDE,Male,0,No,Yes,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,102.11,2661.59,No
+0129-ABCDE,Female,0,Yes,No,19,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,54.51,1027.11,Yes
+0130-ABCDE,Female,0,No,Yes,17,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Mailed check,79.78,1357.8,Yes
+0131-ABCDE,Female,0,No,Yes,43,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,33.62,1455.14,No
+0132-ABCDE,Male,1,Yes,Yes,41,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card,24.9,1012.11,Yes
+0133-ABCDE,Male,0,No,Yes,42,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,39.95,1679.2,Yes
+0134-ABCDE,Male,0,Yes,Yes,50,No,No phone service,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check,31.1,1551.19,Yes
+0135-ABCDE,Male,0,No,No,40,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Credit card,49.65,1982.77,No
+0136-ABCDE,Male,0,Yes,No,39,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,69.95,2728.93,No
+0137-ABCDE,Male,0,No,Yes,23,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,77.42,1781.53,No
+0138-ABCDE,Male,0,No,No,52,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Two year,No,Bank transfer,97.63,5083.78,No
+0139-ABCDE,Male,0,Yes,Yes,47,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Two year,Yes,Bank transfer,84.2,3951.54,No
+0140-ABCDE,Male,0,Yes,No,63,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Credit card,79.43,5001.24,No
+0141-ABCDE,Female,0,No,No,69,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,One year,No,Bank transfer,59.63,4113.54,No
+0142-ABCDE,Male,0,Yes,Yes,43,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,One year,Yes,Electronic check,65.87,2824.32,No
+0143-ABCDE,Female,0,Yes,No,48,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,One year,Yes,Mailed check,59.91,2885.34,Yes
+0144-ABCDE,Female,0,Yes,Yes,34,No,No phone service,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Mailed check,102.89,3491.46,No
+0145-ABCDE,Female,0,Yes,Yes,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,41.37,1651.4,Yes
+0146-ABCDE,Male,1,No,No,61,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,Yes,Credit card,18.82,1153.16,Yes
+0147-ABCDE,Male,0,No,Yes,50,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card,83.71,4185.7,No
+0148-ABCDE,Male,0,Yes,Yes,67,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,No,Bank transfer,38.6,2584.94,No
+0149-ABCDE,Male,0,Yes,Yes,62,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check,107.71,6679.31,No
+0150-ABCDE,Female,0,Yes,No,58,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Mailed check,104.58,6071.5,No
+0151-ABCDE,Male,0,Yes,Yes,33,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,25.96,859.62,Yes
+0152-ABCDE,Male,0,No,Yes,16,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Mailed check,28.94,461.61,No
+0153-ABCDE,Male,0,No,No,48,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Two year,No,Mailed check,68.01,3274.02,Yes
+0154-ABCDE,Male,0,Yes,No,10,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,79.48,791.26,Yes
+0155-ABCDE,Male,0,Yes,Yes,38,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,No,Mailed check,45.88,1741.74,Yes
+0156-ABCDE,Female,0,Yes,Yes,19,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,One year,No,Electronic check,90.29,1724.67,No
+0157-ABCDE,Male,0,No,Yes,36,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,78.04,2816.95,Yes
+0158-ABCDE,Female,0,Yes,Yes,59,Yes,No,DSL,Yes,No,No,No,No,No,One year,Yes,Credit card,50.89,3003.47,No
+0159-ABCDE,Male,0,No,Yes,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card,20.8,1315.68,No
+0160-ABCDE,Female,0,Yes,No,46,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,93.64,4309.95,No
+0161-ABCDE,Male,0,No,Yes,3,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,39.83,113.71,No
+0162-ABCDE,Male,1,Yes,Yes,65,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Credit card,102.11,6632.93,No
+0163-ABCDE,Female,0,No,Yes,8,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card,60.49,485.24,Yes
+0164-ABCDE,Female,0,Yes,No,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,76.25,3889.74,No
+0165-ABCDE,Female,0,Yes,Yes,6,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Mailed check,105.98,630.77,Yes
+0166-ABCDE,Male,0,Yes,No,39,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card,105.04,4103.54,Yes
+0167-ABCDE,Female,0,No,Yes,60,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,55.59,3329.13,Yes
+0168-ABCDE,Male,0,Yes,Yes,28,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer,39.24,1106.18,Yes
+0169-ABCDE,Male,0,No,Yes,54,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,One year,No,Mailed check,96.15,5195.29,Yes
+0170-ABCDE,Female,0,No,Yes,37,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,One year,No,Credit card,61.77,2280.73,No
+0171-ABCDE,Female,0,Yes,Yes,9,No,No phone service,Fiber optic,No,No,No,Yes,No,No,One year,Yes,Credit card,37.55,343.89,Yes
+0172-ABCDE,Male,1,Yes,Yes,56,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,109.14,6118.79,Yes
+0173-ABCDE,Male,0,Yes,Yes,59,Yes,No,DSL,No,No,No,No,No,No,Two year,No,Bank transfer,38.16,2247.38,Yes
+0174-ABCDE,Female,0,No,No,2,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Credit card,20.84,35.4,No
+0175-ABCDE,Female,0,Yes,Yes,61,No,No phone service,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer,20.29,1242.15,No
+0176-ABCDE,Female,1,No,No,58,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,80.79,4692.22,Yes
+0177-ABCDE,Male,0,No,Yes,60,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card,84.75,5076.53,No
+0178-ABCDE,Male,0,Yes,Yes,40,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,No,Electronic check,49.51,1986.44,Yes
+0179-ABCDE,Male,1,Yes,Yes,36,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Two year,Yes,Credit card,50.41,1819.96,No
+0180-ABCDE,Male,1,Yes,Yes,37,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,52.37,1936.77,No
+0181-ABCDE,Male,1,Yes,Yes,18,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,No,Bank transfer,86.61,1568.46,Yes
+0182-ABCDE,Male,0,Yes,Yes,63,Yes,Yes,DSL,No,No,No,Yes,No,No,Two year,Yes,Electronic check,24.09,1526.13,No
+0183-ABCDE,Female,0,Yes,Yes,22,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Mailed check,111.63,2465.64,No
+0184-ABCDE,Male,0,No,Yes,11,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,40.61,445.98,Yes
+0185-ABCDE,Male,1,No,Yes,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,118.72,6881.21,No
+0186-ABCDE,Male,0,No,No,57,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card,35.49,2015.2,Yes
+0187-ABCDE,Female,0,Yes,No,4,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Mailed check,95.79,380.11,Yes
+0188-ABCDE,Male,0,No,No,7,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,40.7,287.06,Yes
+0189-ABCDE,Male,0,No,No,61,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Credit card,26.38,1616.22,Yes
+0190-ABCDE,Female,0,No,Yes,54,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer,106.18,5742.94,Yes
+0191-ABCDE,Male,0,No,Yes,68,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,104.55,7102.9,No
+0192-ABCDE,Male,0,No,No,1,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,58.81,61.78,Yes
+0193-ABCDE,Male,0,Yes,Yes,55,No,No phone service,DSL,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Credit card,88.84,4876.5,No
+0194-ABCDE,Male,0,Yes,Yes,3,Yes,Yes,DSL,No,No,Yes,No,No,Yes,One year,No,Bank transfer,74.24,217.75,No
+0195-ABCDE,Male,0,No,Yes,38,Yes,No,DSL,Yes,Yes,No,No,No,No,Two year,Yes,Bank transfer,103.97,3950.61,No
+0196-ABCDE,Female,0,No,Yes,1,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Bank transfer,49.91,53.38,No
+0197-ABCDE,Female,0,No,Yes,38,Yes,No,DSL,No,No,Yes,Yes,No,No,One year,No,Credit card,70.88,2689.33,No
+0198-ABCDE,Female,0,Yes,No,29,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,67.03,1935.42,No
+0199-ABCDE,Male,0,Yes,Yes,5,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,53.82,262.18,Yes
+0200-ABCDE,Male,0,No,Yes,21,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,107.84,2267.2,No
+0201-ABCDE,Male,0,Yes,No,71,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Mailed check,34.92,2473.94,No
+0202-ABCDE,Female,0,Yes,Yes,67,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,33.28,2232.04,Yes
+0203-ABCDE,Male,0,No,Yes,47,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,No,Electronic check,76.23,3587.87,No
+0204-ABCDE,Male,0,Yes,Yes,35,Yes,No,DSL,Yes,No,No,No,No,No,One year,Yes,Credit card,84.33,2948.8,No
+0205-ABCDE,Female,0,Yes,No,68,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,37.81,2578.67,Yes
+0206-ABCDE,Male,1,No,No,69,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card,57.52,3978.64,Yes
+0207-ABCDE,Female,0,Yes,Yes,1,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Mailed check,113.38,117.0,No
+0208-ABCDE,Female,1,Yes,No,68,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card,43.04,2928.83,No
+0209-ABCDE,Female,0,No,Yes,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,85.42,1017.16,Yes
+0210-ABCDE,Male,0,Yes,No,60,Yes,No,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,92.64,5566.21,No
+0211-ABCDE,Male,0,Yes,No,27,Yes,No,DSL,No,No,Yes,Yes,No,Yes,One year,No,Credit card,63.29,1707.1,No
+0212-ABCDE,Male,0,No,No,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,112.47,6302.6,No
+0213-ABCDE,Male,0,No,Yes,23,Yes,No,DSL,No,No,Yes,No,No,Yes,One year,No,Electronic check,92.28,2124.72,No
+0214-ABCDE,Male,0,No,No,25,Yes,No,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Mailed check,64.27,1605.43,No
+0215-ABCDE,Male,0,Yes,No,21,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,75.47,1579.54,Yes
+0216-ABCDE,Male,1,No,Yes,61,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,87.86,5361.24,No
+0217-ABCDE,Female,1,Yes,No,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer,77.77,4898.5,No
+0218-ABCDE,Male,1,No,Yes,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card,106.56,5534.35,No
+0219-ABCDE,Female,0,Yes,No,25,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer,54.12,1356.59,No
+0220-ABCDE,Male,0,No,Yes,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,48.39,2667.3,No
+0221-ABCDE,Male,1,No,No,46,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer,39.74,1833.29,Yes
+0222-ABCDE,Male,0,No,Yes,32,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer,22.05,695.85,Yes
+0223-ABCDE,Female,0,No,Yes,55,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Mailed check,22.57,1242.98,No
+0224-ABCDE,Female,0,Yes,Yes,5,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Two year,No,Mailed check,105.69,523.1,Yes
+0225-ABCDE,Female,0,No,Yes,36,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,86.43,3111.66,No
+0226-ABCDE,Female,1,No,Yes,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card,84.63,4156.53,Yes
+0227-ABCDE,Male,0,Yes,Yes,58,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,80.02,4640.02,No
+0228-ABCDE,Female,0,No,Yes,39,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Bank transfer,103.6,4044.05,Yes
+0229-ABCDE,Male,0,Yes,Yes,61,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Credit card,66.52,4054.29,Yes
+0230-ABCDE,Male,0,No,Yes,9,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,105.73,943.04,No
+0231-ABCDE,Female,0,No,No,6,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,54.37,325.93,Yes
+0232-ABCDE,Female,1,No,Yes,35,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer,111.38,3898.01,Yes
+0233-ABCDE,Female,0,Yes,No,39,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Credit card,88.47,3441.98,No
+0234-ABCDE,Female,0,No,No,22,No,No phone service,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Mailed check,44.1,965.63,Yes
+0235-ABCDE,Female,0,No,Yes,41,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,Yes,Credit card,74.94,3082.08,Yes
+0236-ABCDE,Female,1,No,Yes,5,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,71.82,353.34,Yes
+0237-ABCDE,Female,0,Yes,No,42,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,One year,Yes,Electronic check,32.11,1357.99,No
+0238-ABCDE,Female,1,Yes,Yes,67,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,One year,No,Bank transfer,77.67,5211.85,Yes
+0239-ABCDE,Male,0,No,Yes,30,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,49.89,1506.54,Yes
+0240-ABCDE,Female,0,Yes,Yes,57,No,No phone service,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer,23.51,1331.13,No
+0241-ABCDE,Female,0,No,No,29,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,113.59,3302.66,Yes
+0242-ABCDE,Male,0,No,Yes,37,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card,82.72,3052.91,No
+0243-ABCDE,Female,0,No,Yes,13,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,No,Mailed check,106.38,1375.03,No
+0244-ABCDE,Male,0,No,No,32,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,86.19,2767.48,Yes
+0245-ABCDE,Male,0,No,No,46,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Electronic check,54.13,2495.55,No
+0246-ABCDE,Female,1,No,Yes,23,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,69.78,1605.64,Yes
+0247-ABCDE,Male,0,No,Yes,45,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card,86.16,3879.12,Yes
+0248-ABCDE,Male,0,Yes,No,17,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Credit card,114.76,1952.14,No
+0249-ABCDE,Male,1,Yes,Yes,66,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card,43.74,2893.31,Yes
+0250-ABCDE,Male,0,Yes,Yes,6,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer,106.19,635.36,No
+0251-ABCDE,Female,0,Yes,Yes,18,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,111.12,1992.16,No
+0252-ABCDE,Male,1,Yes,No,22,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer,85.63,1881.29,Yes
+0253-ABCDE,Female,0,Yes,Yes,33,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check,111.84,3687.98,No
+0254-ABCDE,Male,0,Yes,No,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,58.24,1739.59,No
+0255-ABCDE,Male,0,No,No,32,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,114.03,3640.51,No
+0256-ABCDE,Male,0,No,Yes,42,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,88.88,3737.1,No
+0257-ABCDE,Male,0,No,Yes,10,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,No,Credit card,22.47,222.52,No
+0258-ABCDE,Female,0,No,Yes,36,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card,109.39,3940.07,Yes
+0259-ABCDE,Female,1,Yes,Yes,34,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Credit card,66.94,2273.74,No
+0260-ABCDE,Male,0,Yes,Yes,28,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,64.51,1816.08,No
+0261-ABCDE,Male,0,No,No,11,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,75.18,825.34,Yes
+0262-ABCDE,Female,0,No,Yes,39,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,One year,Yes,Bank transfer,33.26,1302.44,No
+0263-ABCDE,Male,0,Yes,No,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,65.4,3069.65,Yes
+0264-ABCDE,Male,0,No,Yes,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,101.78,1924.05,No
+0265-ABCDE,Male,0,No,Yes,15,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card,19.81,295.36,Yes
+0266-ABCDE,Female,0,No,Yes,28,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card,45.68,1278.44,No
+0267-ABCDE,Female,0,No,Yes,24,No,No phone service,DSL,No,Yes,Yes,Yes,No,No,One year,No,Credit card,18.5,451.82,No
+0268-ABCDE,Female,1,Yes,No,9,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card,60.03,542.25,Yes
+0269-ABCDE,Male,0,No,Yes,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,91.45,4295.81,No
+0270-ABCDE,Male,1,No,Yes,33,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card,98.53,3253.28,No
+0271-ABCDE,Female,0,Yes,Yes,62,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Electronic check,113.24,7023.39,Yes
+0272-ABCDE,Female,1,Yes,Yes,19,Yes,No,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Mailed check,79.4,1504.08,No
+0273-ABCDE,Female,0,No,Yes,67,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,43.84,2946.45,Yes
+0274-ABCDE,Female,0,Yes,Yes,40,No,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,No,Electronic check,111.13,4449.59,Yes
+0275-ABCDE,Male,0,No,No,47,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card,96.17,4523.58,Yes
+0276-ABCDE,Female,0,No,Yes,65,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer,75.98,4934.98,Yes
+0277-ABCDE,Male,0,Yes,No,29,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer,88.16,2550.95,No
+0278-ABCDE,Female,0,No,Yes,50,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Two year,No,Electronic check,111.14,5550.76,No
+0279-ABCDE,Male,0,No,Yes,13,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,89.85, ,Yes
+0280-ABCDE,Female,0,No,Yes,1,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Bank transfer,55.27,55.27,Yes
+0281-ABCDE,Female,0,No,Yes,34,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer,89.91,3049.75,No
+0282-ABCDE,Female,0,Yes,Yes,48,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,22.3,1064.42,Yes
+0283-ABCDE,Female,0,Yes,Yes,48,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,One year,No,Bank transfer,57.08,2745.51,No
+0284-ABCDE,Male,0,No,Yes,49,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Credit card,59.09,2903.65,No
+0285-ABCDE,Female,0,Yes,Yes,64,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,35.02,2243.54,Yes
+0286-ABCDE,Male,1,No,Yes,61,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Two year,No,Bank transfer,20.57,1262.42,Yes
+0287-ABCDE,Male,0,No,No,29,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,One year,No,Mailed check,31.65,914.7,No
+0288-ABCDE,Male,0,No,Yes,39,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card,84.04,3271.33,Yes
+0289-ABCDE,Male,0,No,Yes,26,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,98.88,2576.74,Yes
+0290-ABCDE,Female,1,No,Yes,17,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,One year,No,Electronic check,117.56,2001.71,Yes
+0291-ABCDE,Male,0,Yes,Yes,71,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,No,Bank transfer,53.06,3764.08,No
+0292-ABCDE,Male,0,No,Yes,13,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Bank transfer,78.49,1019.71,Yes
+0293-ABCDE,Male,0,Yes,Yes,69,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card,112.43,7750.79,Yes
+0294-ABCDE,Female,0,Yes,Yes,26,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,35.04,902.32,No
+0295-ABCDE,Female,0,No,Yes,49,No,No phone service,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,90.37,4431.25,Yes
+0296-ABCDE,Female,1,No,Yes,67,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,No,Electronic check,94.13,6301.76,No
+0297-ABCDE,Female,1,No,Yes,7,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card,27.19,191.07,Yes
+0298-ABCDE,Male,0,No,Yes,58,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Credit card,104.81,6085.2,No
+0299-ABCDE,Male,0,No,Yes,49,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,99.97,4891.44,Yes
+0300-ABCDE,Female,1,Yes,Yes,53,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,One year,No,Credit card,21.61,1150.83,No
+0301-ABCDE,Male,0,No,No,65,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card,27.4,1783.66,No
+0302-ABCDE,Male,0,No,Yes,62,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,23.19,1439.95,Yes
+0303-ABCDE,Male,0,Yes,Yes,17,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,One year,No,Mailed check,51.89,888.74,No
+0304-ABCDE,Female,0,Yes,Yes,43,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Credit card,69.43,2981.12,Yes
+0305-ABCDE,Female,0,No,No,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,71.75,1784.75,No
+0306-ABCDE,Male,0,Yes,Yes,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,45.15,132.85,No
+0307-ABCDE,Female,1,No,Yes,29,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Bank transfer,109.87,3194.47,No
+0308-ABCDE,Female,1,Yes,Yes,32,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,55.26,1759.6,Yes
+0309-ABCDE,Female,0,Yes,Yes,26,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer,22.83,594.13,No
+0310-ABCDE,Female,0,No,Yes,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,48.42,770.98,No
+0311-ABCDE,Female,1,Yes,Yes,25,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,One year,No,Bank transfer,71.63,1790.77,No
+0312-ABCDE,Male,1,Yes,No,54,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer,59.28,3200.24,No
+0313-ABCDE,Female,0,Yes,Yes,28,No,No phone service,Fiber optic,No,No,Yes,No,No,No,Two year,Yes,Mailed check,45.77,1286.67,Yes
+0314-ABCDE,Male,1,Yes,No,56,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer,31.45,1770.37,No
+0315-ABCDE,Male,1,Yes,No,65,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,100.58,6541.35,Yes
+0316-ABCDE,Female,0,Yes,Yes,41,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,118.36,4856.03,No
+0317-ABCDE,Male,0,No,Yes,51,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,51.37,2626.42,Yes
+0318-ABCDE,Male,0,No,Yes,71,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,56.6,4020.6,Yes
+0319-ABCDE,Male,0,Yes,Yes,29,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Two year,No,Electronic check,80.36,2331.15,No
+0320-ABCDE,Female,0,No,Yes,19,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,90.45,1723.42,Yes
+0321-ABCDE,Female,1,No,No,66,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,57.65,3803.12,Yes
+0322-ABCDE,Male,0,No,No,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,109.2,4487.17,No
+0323-ABCDE,Female,0,Yes,Yes,45,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Two year,No,Credit card,74.53,3344.72,Yes
+0324-ABCDE,Female,0,No,Yes,15,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer,63.51,962.07,Yes
+0325-ABCDE,Female,0,Yes,No,3,No,No phone service,DSL,No,No,Yes,No,No,Yes,One year,Yes,Bank transfer,83.24,252.82,No
+0326-ABCDE,Female,1,No,No,11,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer,114.01,1248.39,Yes
+0327-ABCDE,Male,0,Yes,No,53,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,98.1,5192.16,No
+0328-ABCDE,Male,0,Yes,Yes,46,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Credit card,22.27,1016.66,No
+0329-ABCDE,Female,0,No,Yes,30,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,One year,Yes,Electronic check,51.65,1555.12,Yes
+0330-ABCDE,Female,0,No,Yes,57,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card,65.54,3745.34,No
+0331-ABCDE,Male,0,Yes,Yes,18,No,No phone service,DSL,No,Yes,No,Yes,No,No,Two year,No,Credit card,49.86,890.49,No
+0332-ABCDE,Male,0,No,Yes,51,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer,88.62,4523.2,No
+0333-ABCDE,Female,0,No,Yes,48,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,101.29,4861.1,Yes
+0334-ABCDE,Male,0,No,Yes,66,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card,91.75,6050.85,Yes
+0335-ABCDE,Female,0,Yes,Yes,8,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,117.68,951.16,Yes
+0336-ABCDE,Female,0,Yes,Yes,22,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,One year,No,Mailed check,45.64,1011.81,No
+0337-ABCDE,Male,1,No,Yes,6,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer,106.19,632.18,Yes
+0338-ABCDE,Male,0,No,Yes,57,No,No phone service,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,95.3,5431.77,Yes
+0339-ABCDE,Female,0,No,Yes,36,No,No phone service,DSL,No,No,No,Yes,No,No,One year,Yes,Mailed check,54.65,1961.03,No
+0340-ABCDE,Female,0,Yes,Yes,57,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,92.03,5252.37,No
+0341-ABCDE,Male,0,Yes,No,49,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,28.71,1415.05,No
+0342-ABCDE,Female,0,No,Yes,45,No,No phone service,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Credit card,97.58,4383.52,Yes
+0343-ABCDE,Male,0,No,Yes,66,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Two year,No,Credit card,71.75, ,No
+0344-ABCDE,Female,1,No,Yes,45,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer,47.63,2153.32,No
+0345-ABCDE,Male,0,No,No,20,Yes,No,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Bank transfer,84.16,1679.37,No
+0346-ABCDE,Male,0,No,Yes,64,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,82.73,5300.35,No
+0347-ABCDE,Male,0,No,Yes,67,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer,39.3,2639.44,No
+0348-ABCDE,Female,1,Yes,Yes,3,Yes,No,DSL,No,No,Yes,Yes,No,Yes,One year,No,Credit card,21.3,56.89,Yes
+0349-ABCDE,Female,0,No,Yes,54,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer,61.83,3338.19,Yes
+0350-ABCDE,Male,0,Yes,Yes,64,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,75.49,4827.14,No
+0351-ABCDE,Female,0,No,Yes,40,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card,106.35,4259.24,Yes
+0352-ABCDE,Male,0,No,No,59,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,111.54,6586.42,No
+0353-ABCDE,Male,0,Yes,Yes,55,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Mailed check,71.39,3921.35,Yes
+0354-ABCDE,Female,1,Yes,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,94.01,5821.35,No
+0355-ABCDE,Female,0,Yes,No,4,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Two year,No,Credit card,62.4,251.71,Yes
+0356-ABCDE,Male,0,Yes,Yes,60,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,No,Mailed check,93.23,5597.4,No
+0357-ABCDE,Female,0,No,No,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,38.83,1161.51,No
+0358-ABCDE,Female,0,Yes,Yes,2,Yes,No,DSL,Yes,Yes,No,No,No,No,One year,Yes,Credit card,55.54,108.07,Yes
+0359-ABCDE,Male,0,No,Yes,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card,81.99,5080.87,No
+0360-ABCDE,Male,0,Yes,Yes,49,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,20.07,975.2,Yes
+0361-ABCDE,Female,0,No,Yes,9,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer,90.86,824.8,Yes
+0362-ABCDE,Male,0,No,Yes,31,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer,102.22,3160.12,Yes
+0363-ABCDE,Male,0,No,Yes,61,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer,58.36,3554.19,Yes
+0364-ABCDE,Female,0,No,Yes,48,No,No phone service,DSL,Yes,No,Yes,Yes,No,Yes,One year,No,Electronic check,63.27,3028.24,No
+0365-ABCDE,Male,0,No,Yes,25,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,No,Credit card,103.8,2600.86,Yes
+0366-ABCDE,Male,0,No,Yes,36,Yes,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check,96.2,3457.34,No
+0367-ABCDE,Female,0,Yes,Yes,8,Yes,No,DSL,Yes,Yes,No,No,Yes,No,One year,No,Electronic check,47.21,370.36,No
+0368-ABCDE,Female,0,No,Yes,58,Yes,No,DSL,Yes,Yes,No,No,No,Yes,One year,No,Bank transfer,50.81,2956.82,No
+0369-ABCDE,Male,1,Yes,Yes,45,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check,86.48,3892.44,Yes
+0370-ABCDE,Male,1,Yes,No,62,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Two year,Yes,Mailed check,74.85,4647.5,No
+0371-ABCDE,Female,0,No,Yes,39,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,One year,Yes,Mailed check,34.55,1337.78,No
+0372-ABCDE,Female,0,Yes,No,58,Yes,No,DSL,Yes,No,No,Yes,No,Yes,One year,No,Credit card,49.4,2868.3,No
+0373-ABCDE,Female,0,No,Yes,64,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer,108.7,6966.45,Yes
+0374-ABCDE,Female,0,Yes,Yes,44,Yes,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer,87.41,3855.17,No
+0375-ABCDE,Male,0,No,Yes,29,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,One year,Yes,Electronic check,117.34,3410.14,No
+0376-ABCDE,Female,0,Yes,Yes,59,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer,95.33,5634.26,Yes
+0377-ABCDE,Female,0,No,Yes,71,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,112.92,8017.65,Yes
+0378-ABCDE,Male,0,No,No,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,39.98,358.47,No
+0379-ABCDE,Female,0,No,Yes,6,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Mailed check,95.78,584.41,Yes
+0380-ABCDE,Male,0,No,No,29,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Mailed check,20.28,590.2,No
+0381-ABCDE,Female,0,Yes,No,58,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Mailed check,85.66,4975.12,Yes
+0382-ABCDE,Female,0,No,No,17,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,65.41,1110.05,Yes
+0383-ABCDE,Female,0,Yes,No,16,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,53.1,851.43,Yes
+0384-ABCDE,Male,0,Yes,Yes,3,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,104.92,304.78,Yes
+0385-ABCDE,Male,0,Yes,Yes,21,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,104.1,2179.88,No
+0386-ABCDE,Female,0,No,Yes,64,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,One year,Yes,Mailed check,20.49,1314.43,No
+0387-ABCDE,Male,0,Yes,Yes,36,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,79.51,2858.63,No
+0388-ABCDE,Male,0,Yes,Yes,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,55.22,3425.24,No
+0389-ABCDE,Male,0,Yes,No,42,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,60.02,2525.26,Yes
+0390-ABCDE,Male,0,No,Yes,42,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer,101.87,4270.32,No
+0391-ABCDE,Male,0,No,Yes,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,49.39,3011.31,No
+0392-ABCDE,Male,1,Yes,Yes,13,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Two year,No,Electronic check,113.03,1463.74,No
+0393-ABCDE,Female,1,No,Yes,11,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Mailed check,36.3,391.32,Yes
+0394-ABCDE,Female,0,No,Yes,54,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,One year,Yes,Electronic check,84.85,4585.5,Yes
+0395-ABCDE,Male,0,Yes,No,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,85.8,1380.02,Yes
+0396-ABCDE,Female,0,Yes,Yes,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card,43.6,341.49,No
+0397-ABCDE,Female,0,No,Yes,59,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Bank transfer,50.89,3005.76,No
+0398-ABCDE,Female,1,Yes,Yes,57,Yes,No,DSL,Yes,Yes,No,Yes,Yes,No,Two year,No,Credit card,102.15,5823.17,No
+0399-ABCDE,Female,0,No,Yes,40,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,94.81,3795.15,Yes
+0400-ABCDE,Male,0,No,Yes,59,Yes,No,DSL,Yes,No,Yes,No,Yes,No,Two year,No,Bank transfer,51.32,3029.6,No
+0401-ABCDE,Female,0,No,Yes,2,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Two year,No,Bank transfer,71.91,138.79,No
+0402-ABCDE,Female,0,No,Yes,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,24.45,252.54,No
+0403-ABCDE,Male,0,No,Yes,44,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer,39.23,1731.7,Yes
+0404-ABCDE,Male,0,No,Yes,11,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card,67.07,728.96,Yes
+0405-ABCDE,Female,0,Yes,Yes,2,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,26.89,46.38,Yes
+0406-ABCDE,Female,1,Yes,Yes,50,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card,103.0,5156.23,Yes
+0407-ABCDE,Female,1,No,Yes,12,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Two year,Yes,Bank transfer,90.41,1077.36,Yes
+0408-ABCDE,Female,0,No,Yes,23,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Bank transfer,113.09,2597.97,No
+0409-ABCDE,Female,0,No,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,87.94,1583.75,Yes
+0410-ABCDE,Female,0,Yes,Yes,62,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,112.76,6983.14,No
+0411-ABCDE,Male,0,No,Yes,62,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,73.98,4595.06,No
+0412-ABCDE,Female,0,Yes,Yes,38,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,78.57,2992.11,Yes
+0413-ABCDE,Female,0,No,Yes,67,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer,116.44,7796.75,No
+0414-ABCDE,Male,0,No,Yes,38,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,Yes,Mailed check,82.78,3150.94,No
+0415-ABCDE,Male,0,Yes,Yes,67,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card,21.34,1434.12,Yes
+0416-ABCDE,Male,0,Yes,No,61,No,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,90.99,5553.16,No
+0417-ABCDE,Male,0,No,Yes,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer,109.25,109.25,Yes
+0418-ABCDE,Female,1,No,Yes,45,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,98.21,4410.08,Yes
+0419-ABCDE,Female,0,No,Yes,28,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer,76.93,2152.81,No
+0420-ABCDE,Female,0,Yes,Yes,21,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,One year,Yes,Mailed check,85.72,1801.27,No
+0421-ABCDE,Female,1,Yes,Yes,13,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Bank transfer,117.76,1530.4,No
+0422-ABCDE,Female,0,Yes,Yes,27,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,No,Mailed check,27.36,736.49,No
+0423-ABCDE,Female,1,Yes,No,7,No,No phone service,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,85.31,596.19,Yes
+0424-ABCDE,Male,0,Yes,Yes,22,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,No,Mailed check,46.73,1035.97,Yes
+0425-ABCDE,Female,0,Yes,Yes,53,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card,82.58,4384.55,No
+0426-ABCDE,Male,0,No,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,79.32,307.98,Yes
+0427-ABCDE,Male,0,No,Yes,23,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Bank transfer,33.67,769.98,Yes
+0428-ABCDE,Female,0,Yes,No,70,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Credit card,39.03,2735.08,No
+0429-ABCDE,Male,0,No,Yes,33,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Credit card,80.72,2656.47,No
+0430-ABCDE,Female,0,No,No,28,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Two year,Yes,Electronic check,31.14,874.53,No
+0431-ABCDE,Male,0,Yes,Yes,8,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,No,Bank transfer,44.9,366.39,Yes
+0432-ABCDE,Female,1,No,No,1,Yes,No,DSL,Yes,No,Yes,No,Yes,No,One year,No,Electronic check,102.19,102.19,No
+0433-ABCDE,Male,1,Yes,No,37,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,51.12,1886.25,No
+0434-ABCDE,Female,0,Yes,Yes,63,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer,67.3,4248.19,No
+0435-ABCDE,Female,0,No,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,112.83,2487.02,No
+0436-ABCDE,Female,0,Yes,Yes,70,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,41.08,2866.18,No
+0437-ABCDE,Female,0,Yes,Yes,21,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer,57.41,1206.37,Yes
+0438-ABCDE,Female,1,Yes,Yes,35,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,One year,Yes,Electronic check,79.2,2766.31,No
+0439-ABCDE,Male,0,Yes,Yes,5,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,94.16,477.01,No
+0440-ABCDE,Male,0,Yes,Yes,60,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,108.87,6537.13,Yes
+0441-ABCDE,Male,0,Yes,Yes,46,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,110.26,5075.53,Yes
+0442-ABCDE,Female,0,Yes,Yes,50,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card,96.3,4824.84,Yes
+0443-ABCDE,Male,0,Yes,No,48,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,One year,No,Mailed check,41.2,1975.82,No
+0444-ABCDE,Female,1,No,No,6,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,Two year,Yes,Credit card,20.74,118.52,No
+0445-ABCDE,Female,0,No,Yes,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,56.82,3190.26,No
+0446-ABCDE,Male,0,No,Yes,59,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,32.48,1909.92,No
+0447-ABCDE,Male,0,Yes,Yes,29,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Two year,No,Mailed check,89.64,2598.66,No
+0448-ABCDE,Female,1,Yes,Yes,71,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,84.69,6007.66,No
+0449-ABCDE,Male,1,No,Yes,18,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,22.67,398.22,No
+0450-ABCDE,Female,0,No,Yes,2,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,102.33,210.54,No
+0451-ABCDE,Female,0,No,Yes,8,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,43.25,348.07,Yes
+0452-ABCDE,Female,0,Yes,No,54,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer,61.69,3334.36,No
+0453-ABCDE,Female,0,No,Yes,38,Yes,No,DSL,No,Yes,No,No,Yes,No,Two year,No,Credit card,85.38,3241.37,No
+0454-ABCDE,Female,1,No,Yes,48,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,61.41,2952.85,No
+0455-ABCDE,Male,0,Yes,Yes,27,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,62.6,1682.26,Yes
+0456-ABCDE,Male,0,No,Yes,20,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Credit card,24.85,488.89,Yes
+0457-ABCDE,Female,0,Yes,Yes,12,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,Yes,Electronic check,58.6,694.23,No
+0458-ABCDE,Female,0,Yes,Yes,43,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,No,Bank transfer,95.12,4095.22,No
+0459-ABCDE,Male,0,Yes,Yes,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,110.23,6729.3,No
+0460-ABCDE,Male,0,No,Yes,31,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer,59.81,1849.03,No
+0461-ABCDE,Female,0,No,No,61,Yes,Yes,DSL,No,No,No,No,Yes,No,Two year,Yes,Bank transfer,60.82,3714.98,Yes
+0462-ABCDE,Male,0,Yes,No,67,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,88.86,5947.83,Yes
+0463-ABCDE,Female,0,No,Yes,35,Yes,No,DSL,Yes,No,No,No,No,No,Two year,No,Credit card,113.0,3963.43,No
+0464-ABCDE,Male,0,No,Yes,15,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,45.09,669.81,Yes
+0465-ABCDE,Female,0,No,Yes,16,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Electronic check,62.48,998.22,No
+0466-ABCDE,Male,0,No,Yes,13,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,98.25,1281.93,No
+0467-ABCDE,Female,0,Yes,Yes,35,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card,79.52,2789.48,No
+0468-ABCDE,Male,0,No,Yes,59,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer,29.36,1734.54,No
+0469-ABCDE,Male,0,Yes,Yes,21,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Bank transfer,81.34,1714.86,Yes
+0470-ABCDE,Female,0,Yes,Yes,54,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Mailed check,37.02,1991.82,No
+0471-ABCDE,Male,0,No,Yes,30,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,69.53,2081.08,Yes
+0472-ABCDE,Female,1,Yes,No,48,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card,71.42,3432.59,Yes
+0473-ABCDE,Male,0,No,No,35,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer,106.31,3728.39,Yes
+0474-ABCDE,Female,0,No,No,38,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,64.73,2465.69,Yes
+0475-ABCDE,Male,0,Yes,Yes,31,Yes,No,DSL,Yes,No,Yes,No,Yes,No,One year,Yes,Electronic check,46.33,1432.8,Yes
+0476-ABCDE,Female,0,Yes,No,24,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,41.46,988.39,Yes
+0477-ABCDE,Male,0,Yes,Yes,49,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,No,Bank transfer,106.11,5200.4,No
+0478-ABCDE,Female,0,Yes,No,32,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer,35.44,1126.33,No
+0479-ABCDE,Male,0,No,Yes,55,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Credit card,61.05,3362.63,No
+0480-ABCDE,Female,0,No,No,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,37.06,2140.65,No
+0481-ABCDE,Female,0,No,Yes,3,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Credit card,95.97,279.6,No
+0482-ABCDE,Female,0,Yes,No,69,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,65.92,4556.62,No
+0483-ABCDE,Male,0,Yes,No,10,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,53.54,543.92,Yes
+0484-ABCDE,Female,0,Yes,Yes,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,54.54,1370.07,No
+0485-ABCDE,Male,0,No,Yes,68,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer,103.9,7061.32,Yes
+0486-ABCDE,Female,0,Yes,No,61,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,73.9,4504.44,No
+0487-ABCDE,Male,0,No,Yes,29,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,No,Credit card,90.4,2615.05,No
+0488-ABCDE,Female,0,Yes,No,19,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer,108.4,2058.96,No
+0489-ABCDE,Male,0,No,Yes,43,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card,108.88,4683.61,Yes
+0490-ABCDE,Male,1,No,Yes,66,No,No phone service,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Bank transfer,51.27,3388.78,No
+0491-ABCDE,Female,0,Yes,Yes,61,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer,113.97,6953.82,Yes
+0492-ABCDE,Male,0,Yes,Yes,43,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,20.75,885.98,Yes
+0493-ABCDE,Male,0,No,No,25,No,No phone service,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,56.12,1397.97,No
+0494-ABCDE,Female,0,No,Yes,20,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check,108.28,2170.6,No
+0495-ABCDE,Male,0,Yes,Yes,48,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer,45.85,2198.24,No
+0496-ABCDE,Male,0,Yes,Yes,24,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,45.69,1089.3,Yes
+0497-ABCDE,Male,1,No,Yes,11,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,Yes,Electronic check,48.66,526.35,No
+0498-ABCDE,Female,0,Yes,No,55,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer,79.79,4395.19,No
+0499-ABCDE,Male,1,No,No,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer,62.3,1751.89,No
+0500-ABCDE,Female,0,No,Yes,69,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,91.29,6295.52,No
+0501-ABCDE,Male,0,Yes,No,63,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,108.19,6818.38,No
+0502-ABCDE,Male,0,Yes,No,59,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,86.01,5076.86,Yes
+0503-ABCDE,Male,1,Yes,Yes,5,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card,38.8,194.91,No
+0504-ABCDE,Female,0,Yes,No,51,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,111.98,5719.69,Yes
+0505-ABCDE,Male,1,Yes,Yes,21,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Credit card,44.83,938.61,Yes
+0506-ABCDE,Male,0,No,Yes,12,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,33.31,401.95,Yes
+0507-ABCDE,Female,0,No,No,50,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card,27.29,1362.02,No
+0508-ABCDE,Male,1,Yes,Yes,4,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Electronic check,74.87,297.87,Yes
+0509-ABCDE,Female,0,Yes,No,42,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,29.68,1255.05,No
+0510-ABCDE,Female,0,Yes,No,38,No,No phone service,DSL,Yes,Yes,No,Yes,Yes,No,One year,No,Credit card,32.2,1223.23,No
+0511-ABCDE,Male,0,No,Yes,25,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Credit card,48.4,1217.95,Yes
+0512-ABCDE,Female,1,Yes,No,14,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer,46.56,646.85,No
+0513-ABCDE,Male,1,Yes,Yes,32,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,One year,No,Mailed check,78.98,2533.34,Yes
+0514-ABCDE,Female,0,No,Yes,11,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer,100.33,1113.31,No
+0515-ABCDE,Female,0,No,Yes,61,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,94.77,5778.15,Yes
+0516-ABCDE,Male,1,Yes,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,44.63,796.83,No
+0517-ABCDE,Female,0,Yes,Yes,27,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer,42.9,1167.41,No
+0518-ABCDE,Female,0,Yes,Yes,55,Yes,No,DSL,No,No,No,No,No,No,One year,Yes,Electronic check,115.31,6351.1,Yes
+0519-ABCDE,Female,1,No,Yes,54,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Credit card,19.08,1029.94,Yes
+0520-ABCDE,Female,0,Yes,No,21,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Mailed check,106.66,2238.56,Yes
+0521-ABCDE,Female,0,Yes,Yes,44,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,38.32,1677.24,No
+0522-ABCDE,Male,0,Yes,Yes,5,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,No,One year,No,Bank transfer,113.45,558.31,Yes
+0523-ABCDE,Female,1,No,Yes,41,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer,52.65,2165.15,No
+0524-ABCDE,Male,1,No,Yes,59,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,62.51,3684.56,No
+0525-ABCDE,Female,1,Yes,No,54,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card,89.32,4825.21,Yes
+0526-ABCDE,Male,0,Yes,Yes,22,No,No phone service,Fiber optic,No,No,Yes,Yes,No,Yes,One year,No,Bank transfer,77.31,1702.67,No
+0527-ABCDE,Male,1,No,Yes,65,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,One year,Yes,Electronic check,50.2,3254.11,No
+0528-ABCDE,Female,1,No,No,64,Yes,No,DSL,No,Yes,Yes,Yes,No,No,One year,Yes,Mailed check,73.91, ,No
+0529-ABCDE,Female,0,No,Yes,71,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,One year,No,Electronic check,91.69,6515.84,No
+0530-ABCDE,Female,1,No,No,4,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Two year,No,Mailed check,22.5,88.54,Yes
+0531-ABCDE,Male,0,No,Yes,65,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,19.38,1252.64,No
+0532-ABCDE,Female,0,No,No,15,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card,64.29,957.24,Yes
+0533-ABCDE,Male,0,No,Yes,22,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Mailed check,31.5,701.67,No
+0534-ABCDE,Male,0,No,Yes,47,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Credit card,85.02,4001.23,No
+0535-ABCDE,Male,0,No,No,46,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,39.76,1826.47,Yes
+0536-ABCDE,Female,0,Yes,No,14,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,61.75,861.55,No
+0537-ABCDE,Female,0,Yes,No,50,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card,38.12,1903.47,Yes
+0538-ABCDE,Male,0,Yes,Yes,20,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Two year,No,Electronic check,73.37,1463.41,Yes
+0539-ABCDE,Male,0,No,No,50,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Credit card,29.91,1503.88,Yes
+0540-ABCDE,Female,0,Yes,No,33,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,No,Mailed check,20.57,672.66,No
+0541-ABCDE,Male,0,No,Yes,59,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card,23.39,1387.09,No
+0542-ABCDE,Female,0,No,No,43,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,114.15,4907.55,No
+0543-ABCDE,Male,0,Yes,No,12,No,No phone service,DSL,No,No,Yes,No,Yes,No,One year,Yes,Electronic check,32.55,389.59,Yes
+0544-ABCDE,Female,0,No,Yes,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,89.45,3586.86,No
+0545-ABCDE,Male,1,Yes,Yes,20,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer,25.08,493.28,No
+0546-ABCDE,Female,0,Yes,Yes,38,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,29.12,1101.06,Yes
+0547-ABCDE,Male,0,Yes,Yes,3,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,69.39,215.71,Yes
+0548-ABCDE,Female,0,No,Yes,28,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer,64.97,1815.84,Yes
+0549-ABCDE,Female,1,Yes,Yes,56,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,113.88,6383.29,Yes
+0550-ABCDE,Male,0,No,Yes,13,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,One year,No,Credit card,113.21,1471.09,No
+0551-ABCDE,Male,1,Yes,Yes,66,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,96.6,6372.28,Yes
+0552-ABCDE,Female,0,Yes,Yes,37,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Two year,Yes,Credit card,78.76,2914.52,Yes
+0553-ABCDE,Male,1,Yes,No,49,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer,63.97,3134.96,Yes
+0554-ABCDE,Female,0,No,No,66,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card,54.05,3564.1,Yes
+0555-ABCDE,Male,1,No,Yes,36,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Credit card,113.43,4085.18,Yes
+0556-ABCDE,Female,0,No,No,54,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,78.84,4261.61,Yes
+0557-ABCDE,Female,0,Yes,Yes,26,Yes,No,DSL,No,No,Yes,No,No,Yes,Two year,No,Credit card,76.45,1985.12,No
+0558-ABCDE,Female,0,Yes,Yes,40,No,No phone service,Fiber optic,No,No,Yes,Yes,No,Yes,One year,Yes,Electronic check,41.56,1671.57,No
+0559-ABCDE,Female,0,No,Yes,43,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,22.94,988.89,Yes
+0560-ABCDE,Female,0,No,Yes,22,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,113.24,2492.21,No
+0561-ABCDE,Female,1,No,No,20,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer,49.78,1000.7,No
+0562-ABCDE,Male,1,No,No,8,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,No,Bank transfer,62.73,502.9,Yes
+0563-ABCDE,Male,0,No,Yes,29,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer,29.77,855.61,Yes
+0564-ABCDE,Male,0,No,Yes,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,102.36,4091.19,No
+0565-ABCDE,Female,0,Yes,Yes,30,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer,21.03,639.97,Yes
+0566-ABCDE,Female,0,No,Yes,55,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,102.07,5617.05,Yes
+0567-ABCDE,Female,0,Yes,Yes,16,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check,32.35,510.95,Yes
+0568-ABCDE,Female,0,Yes,Yes,46,No,No phone service,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer,107.35,4935.6,No
+0569-ABCDE,Male,0,No,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,91.59,5678.46,No
+0570-ABCDE,Male,0,No,No,7,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer,34.8,251.35,No
+0571-ABCDE,Female,0,Yes,Yes,45,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer,75.11,3387.68,No
+0572-ABCDE,Male,0,No,No,59,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,One year,Yes,Mailed check,49.67,2921.31,No
+0573-ABCDE,Male,0,No,Yes,56,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,No,Credit card,36.16,2032.24,No
+0574-ABCDE,Female,0,Yes,Yes,48,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer,104.6,5022.29,Yes
+0575-ABCDE,Male,1,Yes,Yes,27,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,58.8,1593.33,Yes
+0576-ABCDE,Female,0,Yes,Yes,53,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,Yes,Bank transfer,58.3,3090.95,Yes
+0577-ABCDE,Male,0,No,No,35,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer,35.32,1246.12,Yes
+0578-ABCDE,Female,0,Yes,Yes,51,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer,56.75,2901.24,Yes
+0579-ABCDE,Female,0,No,Yes,37,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,No,Bank transfer,105.85,3914.2,Yes
+0580-ABCDE,Female,1,Yes,Yes,57,No,No phone service,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Credit card,54.74,3111.3,Yes
+0581-ABCDE,Female,0,Yes,Yes,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card,113.89,918.54,No
+0582-ABCDE,Male,0,Yes,No,20,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,No,Bank transfer,113.35,2265.53,No
+0583-ABCDE,Female,0,No,Yes,53,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer,32.81,1737.5,No
+0584-ABCDE,Female,1,No,Yes,12,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,No,Mailed check,36.07,431.65,No
+0585-ABCDE,Female,1,Yes,Yes,49,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Two year,No,Mailed check,104.95,5145.19,No
+0586-ABCDE,Male,0,Yes,Yes,17,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,57.72,980.28,Yes
+0587-ABCDE,Female,0,Yes,Yes,64,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card,18.69,1196.83,Yes
+0588-ABCDE,Male,0,No,Yes,42,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer,45.77,1925.5,Yes
+0589-ABCDE,Female,1,Yes,Yes,29,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,78.31,2272.15,No
+0590-ABCDE,Male,0,No,No,19,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,98.58,1866.42,No
+0591-ABCDE,Male,1,Yes,No,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,31.66,343.91,Yes
+0592-ABCDE,Female,0,Yes,No,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card,29.36,1458.37,No
+0593-ABCDE,Male,0,Yes,Yes,71,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer,110.92,7870.63,Yes
+0594-ABCDE,Female,0,Yes,Yes,58,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer,93.74,5437.48,Yes
+0595-ABCDE,Female,0,Yes,Yes,34,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,77.52,2643.37,No
+0596-ABCDE,Female,0,Yes,No,20,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,One year,No,Bank transfer,95.55,1909.89,Yes
+0597-ABCDE,Male,0,No,Yes,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,61.35,3069.82,No
+0598-ABCDE,Male,0,Yes,Yes,10,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,94.47,943.12,Yes
+0599-ABCDE,Female,0,No,Yes,32,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,55.62,1789.31,Yes
+0600-ABCDE,Female,0,Yes,Yes,52,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,42.78,2221.41,Yes
+0601-ABCDE,Male,0,Yes,Yes,15,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Electronic check,91.52,1362.87,No
+0602-ABCDE,Female,1,No,Yes,3,Yes,Yes,DSL,No,Yes,No,No,No,No,One year,No,Credit card,60.43,187.77,No
+0603-ABCDE,Female,1,Yes,No,37,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check,116.88,4315.78,No
+0604-ABCDE,Female,1,No,Yes,40,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,No,Bank transfer,53.37,2133.32,No
+0605-ABCDE,Male,1,No,Yes,40,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,One year,Yes,Bank transfer,110.88,4437.69,No
+0606-ABCDE,Male,0,Yes,Yes,56,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Electronic check,112.01,6272.63,No
+0607-ABCDE,Male,0,No,Yes,23,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,42.56,985.18,No
+0608-ABCDE,Female,0,No,Yes,11,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,98.47,1092.82,Yes
+0609-ABCDE,Female,0,Yes,No,64,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,61.77,3944.53,No
+0610-ABCDE,Female,0,No,Yes,8,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card,110.46,877.05,Yes
+0611-ABCDE,Male,1,Yes,No,56,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,63.49,3549.11,Yes
+0612-ABCDE,Female,0,Yes,Yes,60,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Mailed check,93.05,5574.87,No
+0613-ABCDE,Female,0,Yes,Yes,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,65.18,648.68,No
+0614-ABCDE,Female,0,Yes,No,39,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,41.14,1613.36,No
+0615-ABCDE,Female,0,No,Yes,28,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check,38.28, ,No
+0616-ABCDE,Male,0,Yes,Yes,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,61.01,2979.98,No
+0617-ABCDE,Male,0,Yes,Yes,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,94.18,3390.85,No
+0618-ABCDE,Female,1,No,Yes,13,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,No,Credit card,79.06,1019.99,No
+0619-ABCDE,Male,0,Yes,No,36,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,87.46,3157.36,Yes
+0620-ABCDE,Male,0,Yes,Yes,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card,46.62,1219.47,No
+0621-ABCDE,Female,1,No,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,66.63,257.38,No
+0622-ABCDE,Female,1,No,No,64,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer,22.71,1443.78,No
+0623-ABCDE,Male,1,No,Yes,38,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,100.41,3812.95,No
+0624-ABCDE,Female,1,No,No,22,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card,117.73,2593.84,Yes
+0625-ABCDE,Male,0,No,Yes,2,Yes,No,DSL,Yes,Yes,No,No,No,Yes,One year,Yes,Mailed check,59.14,127.59,Yes
+0626-ABCDE,Female,0,No,No,31,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Credit card,19.35,593.47,No
+0627-ABCDE,Male,0,No,Yes,11,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Two year,Yes,Credit card,35.31,391.16,Yes
+0628-ABCDE,Female,0,Yes,Yes,46,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,83.83,3849.8,Yes
+0629-ABCDE,Male,0,No,Yes,62,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,One year,Yes,Credit card,79.76,4947.89,Yes
+0630-ABCDE,Male,0,No,Yes,69,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,97.43,6723.47,No
+0631-ABCDE,Male,0,No,Yes,64,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,43.77,2810.82,No
+0632-ABCDE,Female,0,Yes,No,10,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card,95.0,957.34,No
+0633-ABCDE,Male,0,Yes,Yes,40,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer,87.39,3499.11,No
+0634-ABCDE,Male,0,No,Yes,24,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Credit card,50.69,1206.63,Yes
+0635-ABCDE,Female,0,No,No,44,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,73.07,3209.1,Yes
+0636-ABCDE,Female,0,No,Yes,60,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,One year,No,Mailed check,33.05,1978.1,Yes
+0637-ABCDE,Male,1,Yes,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,63.73,3948.46,No
+0638-ABCDE,Male,0,Yes,No,17,Yes,No,DSL,Yes,No,No,No,Yes,No,One year,Yes,Credit card,106.81,1807.75,Yes
+0639-ABCDE,Female,0,No,No,65,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,60.58,3941.18,Yes
+0640-ABCDE,Female,0,Yes,No,57,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,102.63,5848.79,Yes
+0641-ABCDE,Female,1,No,Yes,55,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,77.57,4272.9,Yes
+0642-ABCDE,Female,0,Yes,Yes,53,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Credit card,37.53,1991.91,No
+0643-ABCDE,Female,0,Yes,No,56,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,No,Electronic check,76.65,4299.19,Yes
+0644-ABCDE,Male,0,No,Yes,9,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,69.1,624.79,Yes
+0645-ABCDE,Female,0,No,Yes,22,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Mailed check,58.31,1284.03,Yes
+0646-ABCDE,Male,1,No,Yes,13,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer,30.27,393.88,Yes
+0647-ABCDE,Male,0,No,No,48,Yes,Yes,DSL,Yes,No,No,No,Yes,No,One year,Yes,Credit card,60.13,2884.39,No
+0648-ABCDE,Male,0,Yes,Yes,18,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Two year,No,Bank transfer,25.56,461.66,Yes
+0649-ABCDE,Female,1,Yes,Yes,40,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer,28.18,1128.94,No
+0650-ABCDE,Male,1,Yes,Yes,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,60.05,1011.5,No
+0651-ABCDE,Male,0,No,Yes,15,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,48.94,729.61,Yes
+0652-ABCDE,Female,1,Yes,Yes,15,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card,111.27,1664.81,Yes
+0653-ABCDE,Male,0,No,Yes,63,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,56.01,3538.11,No
+0654-ABCDE,Male,0,Yes,Yes,39,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,No,Electronic check,94.41,3684.02,No
+0655-ABCDE,Female,0,No,No,13,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,One year,No,Bank transfer,71.54,931.23,No
+0656-ABCDE,Male,0,No,Yes,32,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Two year,No,Mailed check,89.01,2851.81,No
+0657-ABCDE,Male,0,Yes,No,9,Yes,No,DSL,No,Yes,No,No,Yes,No,One year,Yes,Electronic check,44.39,406.76,No
+0658-ABCDE,Male,1,No,No,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,112.91,4517.28,No
+0659-ABCDE,Female,1,No,Yes,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,71.52,1432.91,Yes
+0660-ABCDE,Female,0,Yes,Yes,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,101.8,6416.47,No
+0661-ABCDE,Female,1,No,Yes,44,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Bank transfer,54.94,2426.25,No
+0662-ABCDE,Male,0,No,No,38,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,28.32,1069.55,No
+0663-ABCDE,Male,0,No,Yes,60,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Credit card,85.96,5161.64,No
+0664-ABCDE,Female,0,Yes,Yes,71,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,19.03,1341.21,No
+0665-ABCDE,Male,0,Yes,Yes,48,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,Yes,Credit card,66.02,3178.34,Yes
+0666-ABCDE,Male,1,No,Yes,18,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Credit card,37.63,675.37,No
+0667-ABCDE,Female,1,Yes,Yes,16,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,81.3,1297.92,Yes
+0668-ABCDE,Female,0,No,Yes,55,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,One year,No,Mailed check,116.68,6409.53,No
+0669-ABCDE,Male,0,No,No,39,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card,64.92,2541.83,Yes
+0670-ABCDE,Male,0,No,Yes,68,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,100.41,6818.97,Yes
+0671-ABCDE,Male,0,No,Yes,59,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,69.28,4086.75,No
+0672-ABCDE,Female,1,No,Yes,62,Yes,No,DSL,No,No,No,No,Yes,No,One year,Yes,Mailed check,68.08,4216.99,No
+0673-ABCDE,Female,0,Yes,No,13,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,111.76,1458.37,Yes
+0674-ABCDE,Female,0,No,Yes,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,107.69,648.84,Yes
+0675-ABCDE,Female,0,Yes,No,60,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,No,One year,Yes,Mailed check,97.22,5841.38,Yes
+0676-ABCDE,Male,0,Yes,Yes,14,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,48.02,665.75,No
+0677-ABCDE,Female,0,No,Yes,54,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,73.02,3943.59,No
+0678-ABCDE,Female,0,No,Yes,4,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,40.75,161.73,Yes
+0679-ABCDE,Female,0,Yes,Yes,39,No,No phone service,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer,62.86,2451.98,No
+0680-ABCDE,Female,0,Yes,Yes,25,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card,66.91,1673.6,No
+0681-ABCDE,Female,1,Yes,Yes,32,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,101.83,3252.68,Yes
+0682-ABCDE,Male,0,No,No,59,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer,108.3,6380.57,No
+0683-ABCDE,Male,0,Yes,Yes,63,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,No,Electronic check,59.92,3776.0,No
+0684-ABCDE,Female,1,No,Yes,38,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer,20.03,751.59,Yes
+0685-ABCDE,Male,0,No,Yes,53,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,104.86,5558.88,Yes
+0686-ABCDE,Female,1,No,Yes,67,Yes,Yes,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,35.77,2390.64,Yes
+0687-ABCDE,Female,0,Yes,Yes,28,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer,80.75,2254.65,No
+0688-ABCDE,Male,0,No,Yes,3,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,20.76,60.52,Yes
+0689-ABCDE,Male,0,No,Yes,22,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card,58.4,1294.7,No
+0690-ABCDE,Female,0,No,Yes,38,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Bank transfer,117.34,4449.01,No
+0691-ABCDE,Female,0,No,Yes,62,No,No phone service,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,28.37,1750.27,Yes
+0692-ABCDE,Female,0,No,Yes,57,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer,60.83,3462.95,No
+0693-ABCDE,Male,0,Yes,Yes,6,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,Yes,Bank transfer,49.12,286.55,Yes
+0694-ABCDE,Female,0,No,Yes,32,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer,109.21,3499.25,No
+0695-ABCDE,Female,0,No,No,10,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer,105.62,1058.41,No
+0696-ABCDE,Female,1,Yes,Yes,3,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,42.14,131.66,No
+0697-ABCDE,Male,1,No,Yes,59,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,26.41,1549.09,Yes
+0698-ABCDE,Female,1,Yes,Yes,49,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Electronic check,81.28, ,No
+0699-ABCDE,Female,0,No,No,59,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,52.06,3066.37,No
+0700-ABCDE,Male,0,Yes,No,31,Yes,No,Fiber optic,No,No,Yes,No,No,No,Two year,No,Credit card,85.79,2653.08,Yes
+0701-ABCDE,Female,0,Yes,Yes,69,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Credit card,21.48,1490.42,Yes
+0702-ABCDE,Female,0,No,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,31.66,1963.67,No
+0703-ABCDE,Male,0,No,Yes,52,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,No,Credit card,87.23,4536.83,Yes
+0704-ABCDE,Female,0,No,Yes,41,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,No,Credit card,39.59,1619.57,No
+0705-ABCDE,Male,0,Yes,No,31,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Credit card,104.44,3235.55,No
+0706-ABCDE,Male,0,Yes,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card,24.14,532.31,No
+0707-ABCDE,Female,0,Yes,Yes,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card,39.91,160.28,No
+0708-ABCDE,Female,0,No,Yes,13,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Mailed check,118.61,1539.68,Yes
+0709-ABCDE,Female,0,Yes,Yes,45,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,61.77,2774.04,Yes
+0710-ABCDE,Female,1,Yes,Yes,42,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,No,Bank transfer,88.9,3738.95,No
+0711-ABCDE,Male,0,No,No,49,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Credit card,36.61,1789.84,Yes
+0712-ABCDE,Female,0,Yes,Yes,20,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Two year,No,Mailed check,79.54,1582.66,No
+0713-ABCDE,Male,0,Yes,Yes,54,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Bank transfer,91.22,4918.11,No
+0714-ABCDE,Female,0,No,Yes,36,No,No phone service,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,49.85,1794.68,Yes
+0715-ABCDE,Female,0,Yes,Yes,1,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card,101.55,101.55,Yes
+0716-ABCDE,Female,0,No,Yes,15,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card,78.89,1192.45,No
+0717-ABCDE,Male,0,No,Yes,17,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card,57.36,981.87,No
+0718-ABCDE,Female,0,No,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card,74.29,1774.41,Yes
+0719-ABCDE,Female,0,No,No,58,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,Yes,Bank transfer,76.21,4421.35,No
+0720-ABCDE,Female,0,No,Yes,23,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Two year,Yes,Bank transfer,34.89,812.39,No
+0721-ABCDE,Female,1,Yes,No,46,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Mailed check,58.72,2698.02,No
+0722-ABCDE,Male,0,Yes,No,8,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,52.76,412.18,No
+0723-ABCDE,Female,0,No,No,59,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card,58.54,3454.97,No
+0724-ABCDE,Male,1,No,Yes,59,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,94.74,5589.75,Yes
+0725-ABCDE,Male,0,Yes,Yes,13,No,No phone service,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,66.75,870.31,Yes
+0726-ABCDE,Male,0,No,Yes,39,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Mailed check,112.75,4390.22,Yes
+0727-ABCDE,Male,0,No,Yes,28,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Credit card,47.76,1340.78,Yes
+0728-ABCDE,Male,0,No,Yes,61,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card,60.03,3655.63,Yes
+0729-ABCDE,Male,1,Yes,Yes,16,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,97.34,1548.08,Yes
+0730-ABCDE,Female,0,Yes,Yes,2,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,One year,No,Credit card,73.13,142.53,Yes
+0731-ABCDE,Male,1,No,No,17,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,73.23,1251.7,Yes
+0732-ABCDE,Male,0,No,Yes,30,Yes,Yes,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer,23.61,706.84,Yes
+0733-ABCDE,Male,0,Yes,Yes,13,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Credit card,58.31,763.71,No
+0734-ABCDE,Female,0,Yes,No,13,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Bank transfer,45.46,589.76,Yes
+0735-ABCDE,Female,0,No,No,43,Yes,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,118.68,5101.48,Yes
+0736-ABCDE,Male,0,No,No,21,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,Yes,Credit card,49.24,1026.23,No
+0737-ABCDE,Female,1,Yes,No,55,Yes,Yes,DSL,No,Yes,No,No,No,No,One year,No,Electronic check,107.14,5883.63,No
+0738-ABCDE,Male,0,Yes,Yes,40,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Mailed check,86.21,3454.95,Yes
+0739-ABCDE,Male,1,Yes,No,15,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Two year,No,Credit card,52.51,791.16,Yes
+0740-ABCDE,Female,0,No,Yes,52,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Credit card,72.88,3784.5,No
+0741-ABCDE,Male,1,Yes,Yes,53,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card,102.72,5453.66,Yes
+0742-ABCDE,Female,0,No,Yes,52,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,107.03,5560.26,No
+0743-ABCDE,Female,0,Yes,Yes,30,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,One year,No,Electronic check,34.37,1024.07,No
+0744-ABCDE,Male,1,Yes,Yes,33,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,52.38,1733.06,Yes
+0745-ABCDE,Male,0,Yes,Yes,57,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer,51.94,2957.3,No
+0746-ABCDE,Female,0,Yes,No,52,No,No phone service,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,No,Bank transfer,22.48,1170.58,No
+0747-ABCDE,Male,0,No,Yes,9,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,78.37,709.91,No
+0748-ABCDE,Male,0,No,Yes,54,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card,104.16,5621.41,Yes
+0749-ABCDE,Male,1,Yes,No,1,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer,56.6,56.6,Yes
+0750-ABCDE,Female,0,No,Yes,44,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Bank transfer,92.62,4067.18,Yes
+0751-ABCDE,Female,0,Yes,Yes,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,81.33,722.7,Yes
+0752-ABCDE,Male,0,Yes,Yes,32,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,56.0,1796.94,No
+0753-ABCDE,Female,0,Yes,Yes,15,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,One year,No,Electronic check,32.43,489.81,No
+0754-ABCDE,Female,0,Yes,Yes,12,No,No phone service,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Electronic check,89.54,1076.1,No
+0755-ABCDE,Female,0,No,No,57,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card,104.13,5925.84,No
+0756-ABCDE,Female,0,Yes,Yes,8,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,87.18,706.62,No
+0757-ABCDE,Female,0,Yes,Yes,27,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card,20.05,534.71,No
+0758-ABCDE,Male,0,No,No,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,39.98,2472.21,Yes
+0759-ABCDE,Male,0,Yes,No,12,Yes,No,Fiber optic,No,No,Yes,No,No,No,One year,Yes,Credit card,25.23,307.0,Yes
+0760-ABCDE,Male,0,Yes,Yes,65,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,75.57,4912.84,Yes
+0761-ABCDE,Female,0,Yes,Yes,42,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,94.28,3958.19,Yes
+0762-ABCDE,Female,0,No,Yes,62,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Two year,No,Mailed check,29.36,1825.75,No
+0763-ABCDE,Male,0,Yes,Yes,11,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,102.5,1129.92,Yes
+0764-ABCDE,Female,0,No,Yes,43,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Credit card,74.08,3186.59,No
+0765-ABCDE,Male,0,Yes,Yes,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer,87.59,1496.61,No
+0766-ABCDE,Male,0,Yes,No,32,No,No phone service,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,115.88,3703.99,No
+0767-ABCDE,Male,0,No,Yes,40,No,No phone service,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Mailed check,26.66,1067.05,No
+0768-ABCDE,Female,0,Yes,Yes,23,No,No phone service,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Bank transfer,108.82,2503.85,No
+0769-ABCDE,Female,0,Yes,Yes,56,Yes,Yes,DSL,Yes,No,No,No,No,No,Two year,No,Electronic check,30.92, ,No
+0770-ABCDE,Male,0,No,Yes,6,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer,57.74,340.84,Yes
+0771-ABCDE,Male,0,No,Yes,50,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,103.82,5195.54,Yes
+0772-ABCDE,Male,1,No,Yes,37,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer,109.33,4037.07,No
+0773-ABCDE,Male,0,No,No,64,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Bank transfer,69.14,4419.23,Yes
+0774-ABCDE,Female,0,No,Yes,54,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,77.96,4216.55,No
+0775-ABCDE,Female,0,Yes,Yes,49,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Bank transfer,89.42,4384.26,No
+0776-ABCDE,Male,0,No,Yes,11,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,101.94,1129.89,Yes
+0777-ABCDE,Male,0,Yes,Yes,49,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer,30.46,1492.79,No
+0778-ABCDE,Female,1,Yes,Yes,21,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Credit card,99.66,2092.05,Yes
+0779-ABCDE,Female,0,Yes,Yes,66,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check,66.62,4399.65,Yes
+0780-ABCDE,Male,0,No,Yes,63,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer,63.54,3995.09,No
+0781-ABCDE,Male,0,No,Yes,28,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card,60.85,1703.39,Yes
+0782-ABCDE,Male,0,Yes,No,17,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card,69.43,1181.64,No
+0783-ABCDE,Female,0,No,No,6,Yes,Yes,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card,113.23,676.16,Yes
+0784-ABCDE,Female,0,No,No,19,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer,73.34,1392.41,No
+0785-ABCDE,Female,0,No,No,56,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,114.04,6377.25,No
+0786-ABCDE,Male,0,No,Yes,28,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card,36.37,1014.28,Yes
+0787-ABCDE,Male,0,Yes,No,66,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,91.03,6017.2,No
+0788-ABCDE,Female,0,Yes,Yes,38,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Electronic check,99.88,3791.66,Yes
+0789-ABCDE,Female,0,No,No,37,No,No phone service,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Mailed check,86.5,3207.76,Yes
+0790-ABCDE,Male,0,Yes,No,68,No,No phone service,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Mailed check,79.25,5393.88,No
+0791-ABCDE,Female,0,No,No,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,75.01,3671.69,No
+0792-ABCDE,Female,0,No,No,43,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,104.77,4502.24,Yes
+0793-ABCDE,Male,0,Yes,Yes,36,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,100.83,3620.77,No
+0794-ABCDE,Female,0,Yes,Yes,58,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Electronic check,30.54,1774.91,No
+0795-ABCDE,Male,1,Yes,Yes,13,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,No,Electronic check,103.53,1344.62,No
+0796-ABCDE,Male,0,No,Yes,52,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Two year,Yes,Mailed check,59.86,3106.67,No
+0797-ABCDE,Male,0,Yes,Yes,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,43.75,2537.53,Yes
+0798-ABCDE,Male,0,No,Yes,32,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Credit card,105.66,3376.34,No
+0799-ABCDE,Male,0,Yes,No,60,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,61.67,3703.08,No
+0800-ABCDE,Male,0,Yes,Yes,58,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer,99.49,5774.91,Yes
+0801-ABCDE,Male,0,No,No,56,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,44.72,2514.27,Yes
+0802-ABCDE,Female,1,No,No,28,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,One year,Yes,Bank transfer,18.64,517.87,No
+0803-ABCDE,Male,0,No,No,1,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Credit card,68.04,68.04,No
+0804-ABCDE,Male,0,No,No,42,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,28.32,1186.89,Yes
+0805-ABCDE,Female,0,No,Yes,48,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Two year,Yes,Credit card,94.06,4517.3,Yes
+0806-ABCDE,Female,1,No,No,40,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Mailed check,46.0,1846.92,No
+0807-ABCDE,Female,0,No,No,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,62.84,3958.45,Yes
+0808-ABCDE,Male,1,No,Yes,4,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,27.0,102.94,Yes
+0809-ABCDE,Female,0,Yes,Yes,38,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer,47.06,1790.66,No
+0810-ABCDE,Male,1,No,No,27,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer,96.79,2614.67,Yes
+0811-ABCDE,Male,0,No,Yes,9,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Credit card,33.48,310.72,Yes
+0812-ABCDE,Male,1,Yes,Yes,16,Yes,No,DSL,No,Yes,No,No,Yes,No,One year,No,Electronic check,83.29,1337.92,No
+0813-ABCDE,Male,0,No,Yes,56,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer,110.45,6178.41,No
+0814-ABCDE,Female,1,Yes,Yes,31,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card,86.57,2682.3,No
+0815-ABCDE,Female,0,Yes,Yes,14,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,99.76,1392.81,Yes
+0816-ABCDE,Male,0,No,No,25,No,No phone service,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,29.2,723.7,Yes
+0817-ABCDE,Male,0,Yes,Yes,34,Yes,No,DSL,No,No,Yes,No,No,No,One year,No,Credit card,43.45,1470.78,No
+0818-ABCDE,Male,0,No,Yes,67,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer,108.15,7242.66,Yes
+0819-ABCDE,Female,0,Yes,Yes,24,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer,90.12,2170.66,No
+0820-ABCDE,Male,0,Yes,Yes,26,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Credit card,82.53,2139.31,No
+0821-ABCDE,Male,0,Yes,No,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer,84.96,1698.82,No
+0822-ABCDE,Female,0,No,Yes,64,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card,59.88,3822.47,No
+0823-ABCDE,Female,1,No,Yes,10,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer,22.73,230.48,Yes
+0824-ABCDE,Male,0,Yes,Yes,67,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer,97.09,6504.44,Yes
+0825-ABCDE,Female,1,Yes,Yes,24,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Credit card,86.46,2071.94,No
+0826-ABCDE,Female,0,No,No,5,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Credit card,65.77,336.51,No
+0827-ABCDE,Male,0,No,No,67,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer,108.68,7288.37,Yes
+0828-ABCDE,Female,0,Yes,Yes,58,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,One year,No,Credit card,52.03,3012.04,No
+0829-ABCDE,Male,0,Yes,Yes,27,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Bank transfer,47.83,1284.23,Yes
+0830-ABCDE,Female,0,No,Yes,15,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,105.97,1588.74,No
+0831-ABCDE,Male,0,No,Yes,35,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,98.35,3451.44,Yes
+0832-ABCDE,Male,0,No,Yes,53,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,70.01,3715.62,No
+0833-ABCDE,Male,0,No,Yes,44,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer,31.39,1375.56,Yes
+0834-ABCDE,Female,1,No,Yes,26,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,39.86,1040.16,Yes
+0835-ABCDE,Male,1,Yes,Yes,47,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer,84.2,3963.34,Yes
+0836-ABCDE,Female,0,No,No,34,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card,56.95,1941.79,No
+0837-ABCDE,Male,0,Yes,No,50,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Mailed check,102.32,5112.57,No
+0838-ABCDE,Male,0,No,Yes,12,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,113.72,1373.34,No
+0839-ABCDE,Female,0,Yes,No,4,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,99.22,397.29,Yes
+0840-ABCDE,Male,0,No,Yes,48,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Credit card,56.19,2706.32,No
+0841-ABCDE,Male,0,No,Yes,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,97.51,5368.62,No
+0842-ABCDE,Female,0,Yes,No,1,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Mailed check,53.57,53.57,No
+0843-ABCDE,Male,1,Yes,No,66,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,35.04,2317.59,No
+0844-ABCDE,Male,0,No,No,30,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card,21.61,653.4,Yes
+0845-ABCDE,Male,0,No,Yes,3,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,57.01,178.8,No
+0846-ABCDE,Male,0,No,Yes,21,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,One year,No,Electronic check,109.06,2291.78,Yes
+0847-ABCDE,Female,0,No,No,49,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,42.27,2065.0,Yes
+0848-ABCDE,Female,0,No,Yes,62,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Credit card,39.0,2419.92,Yes
+0849-ABCDE,Male,1,Yes,Yes,38,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card,115.72,4390.8,Yes
+0850-ABCDE,Female,0,Yes,Yes,15,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,20.76,318.06,No
+0851-ABCDE,Male,1,No,Yes,52,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Mailed check,97.22,5047.68,No
+0852-ABCDE,Female,0,Yes,Yes,46,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Credit card,50.55,2320.91,No
+0853-ABCDE,Male,0,Yes,Yes,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,22.02,544.15,No
+0854-ABCDE,Male,0,Yes,No,21,Yes,Yes,DSL,No,No,No,No,No,No,One year,Yes,Mailed check,110.49,2325.35,No
+0855-ABCDE,Male,0,No,Yes,5,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Mailed check,32.28,163.02,Yes
+0856-ABCDE,Male,1,Yes,Yes,70,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer,73.7,5165.87,Yes
+0857-ABCDE,Male,1,No,Yes,47,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,45.79,2150.98,No
+0858-ABCDE,Male,0,Yes,Yes,68,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Credit card,24.8,1688.32,No
+0859-ABCDE,Female,0,No,Yes,18,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,One year,No,Bank transfer,23.27,415.54,No
+0860-ABCDE,Male,0,Yes,Yes,21,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,29.86,617.6,Yes
+0861-ABCDE,Female,1,No,No,23,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,25.42,588.38,No
+0862-ABCDE,Male,0,No,Yes,64,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,One year,No,Credit card,94.69,6067.46,Yes
+0863-ABCDE,Female,0,Yes,No,67,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card,67.05,4482.51,No
+0864-ABCDE,Female,0,No,Yes,40,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,52.71,2100.27,No
+0865-ABCDE,Female,0,No,Yes,10,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card,60.3,612.83,Yes
+0866-ABCDE,Male,0,No,Yes,52,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer,111.61,5807.38,No
+0867-ABCDE,Male,0,No,Yes,61,Yes,Yes,DSL,No,No,No,No,Yes,No,One year,Yes,Credit card,109.78,6695.33,No
+0868-ABCDE,Female,1,No,No,64,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,90.18,5764.87,Yes
+0869-ABCDE,Male,0,No,Yes,5,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Electronic check,107.16,534.71,No
+0870-ABCDE,Female,0,No,Yes,53,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Credit card,50.37,2667.13,No
+0871-ABCDE,Male,1,No,No,55,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,56.55,3102.14,Yes
+0872-ABCDE,Female,0,Yes,No,37,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Credit card,79.93,2961.59,No
+0873-ABCDE,Female,1,Yes,No,56,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,80.92,4534.65,Yes
+0874-ABCDE,Male,0,No,Yes,59,No,No phone service,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer,66.66,3924.06,No
+0875-ABCDE,Female,0,No,No,69,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,58.52,4046.48,Yes
+0876-ABCDE,Male,1,Yes,Yes,59,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,117.36,6930.17,No
+0877-ABCDE,Female,0,Yes,Yes,2,No,No phone service,Fiber optic,No,Yes,Yes,No,No,Yes,One year,No,Bank transfer,100.77,203.39,No
+0878-ABCDE,Female,0,Yes,Yes,65,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Mailed check,61.97,4036.96,Yes
+0879-ABCDE,Male,0,No,Yes,60,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card,91.34,5485.01,No
+0880-ABCDE,Male,0,Yes,Yes,51,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,45.34,2313.33,No
+0881-ABCDE,Male,0,No,Yes,30,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,One year,Yes,Electronic check,28.32,858.16,No
+0882-ABCDE,Female,0,No,No,11,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Two year,No,Bank transfer,53.67,585.77,Yes
+0883-ABCDE,Male,1,Yes,Yes,39,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer,58.75,2286.12,No
+0884-ABCDE,Female,0,No,Yes,63,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Mailed check,19.91,1261.48,No
+0885-ABCDE,Female,0,No,Yes,64,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,100.14,6416.19,No
+0886-ABCDE,Male,0,No,No,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer,54.35,3310.99,No
+0887-ABCDE,Male,0,No,Yes,54,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,76.58,4126.98,No
+0888-ABCDE,Female,0,Yes,Yes,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card,25.68,1487.53,No
+0889-ABCDE,Female,1,Yes,No,56,No,No phone service,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,35.84,2003.1,No
+0890-ABCDE,Male,0,No,No,34,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,One year,No,Mailed check,107.66,3655.48,No
+0891-ABCDE,Male,0,No,Yes,31,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer,79.42,2468.02,Yes
+0892-ABCDE,Male,0,Yes,Yes,52,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Bank transfer,113.75,5911.08,No
+0893-ABCDE,Male,0,No,No,1,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer,118.62,126.1,Yes
+0894-ABCDE,Male,0,Yes,Yes,55,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,One year,Yes,Electronic check,55.62,3066.88,No
+0895-ABCDE,Female,0,No,Yes,22,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check,48.28,1065.73,No
+0896-ABCDE,Female,1,No,No,40,No,No phone service,Fiber optic,No,Yes,Yes,Yes,No,No,One year,Yes,Mailed check,104.51,4181.46,Yes
+0897-ABCDE,Female,0,Yes,Yes,1,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,118.61,118.61,Yes
+0898-ABCDE,Female,0,Yes,Yes,65,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check,81.53,5300.22,Yes
+0899-ABCDE,Male,0,Yes,Yes,63,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,98.16,6178.41,No
+0900-ABCDE,Male,0,Yes,Yes,54,No,No phone service,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Credit card,96.82,5226.27,Yes
+0901-ABCDE,Male,0,No,Yes,42,Yes,No,DSL,Yes,No,No,Yes,No,No,One year,Yes,Mailed check,53.96,2271.5,No
+0902-ABCDE,Female,0,Yes,No,21,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,75.96,1595.46,No
+0903-ABCDE,Female,0,No,Yes,22,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,101.97,2240.47,No
+0904-ABCDE,Male,0,Yes,Yes,38,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check,87.41,3322.7,Yes
+0905-ABCDE,Male,0,Yes,Yes,8,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,Yes,Credit card,20.38,161.62,No
+0906-ABCDE,Female,0,No,Yes,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,52.09,3228.7,No
+0907-ABCDE,Female,1,Yes,No,47,Yes,No,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer,32.77,1547.2,No
+0908-ABCDE,Male,1,Yes,Yes,17,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer,41.66,698.82,Yes
+0909-ABCDE,Male,0,Yes,Yes,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,109.25,1857.78,No
+0910-ABCDE,Female,1,Yes,Yes,13,Yes,No,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,21.96,291.09,Yes
+0911-ABCDE,Male,0,No,Yes,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,40.34,685.42,No
+0912-ABCDE,Male,0,No,Yes,38,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,49.36,1879.12,Yes
+0913-ABCDE,Male,0,Yes,No,45,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,80.25,3603.91,Yes
+0914-ABCDE,Female,0,Yes,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,71.93,436.91,No
+0915-ABCDE,Female,0,Yes,Yes,35,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Electronic check,40.19,1397.08,Yes
+0916-ABCDE,Female,1,No,Yes,14,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Credit card,34.76,480.03,No
+0917-ABCDE,Female,0,No,No,61,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,42.05, ,No
+0918-ABCDE,Female,0,No,No,15,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,68.75,1025.95,Yes
+0919-ABCDE,Female,0,No,Yes,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer,45.5,2465.41,No
+0920-ABCDE,Female,1,Yes,Yes,27,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Credit card,113.48,3063.1,No
+0921-ABCDE,Male,0,Yes,Yes,13,No,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,64.87,844.41,Yes
+0922-ABCDE,Male,0,Yes,No,31,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check,24.16,740.0,Yes
+0923-ABCDE,Male,0,No,No,35,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card,91.54,3197.63,No
+0924-ABCDE,Male,0,Yes,Yes,60,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer,51.3,3077.45,Yes
+0925-ABCDE,Male,1,No,Yes,6,No,No phone service,Fiber optic,Yes,No,No,Yes,No,No,Two year,Yes,Credit card,83.93,493.95,No
+0926-ABCDE,Male,1,No,No,69,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,46.35,3195.71,No
+0927-ABCDE,Male,0,Yes,No,58,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer,75.61,4379.95,Yes
+0928-ABCDE,Female,1,Yes,No,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,95.85,4697.8,No
+0929-ABCDE,Female,0,Yes,No,23,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Credit card,111.51,2561.25,Yes
+0930-ABCDE,Male,1,No,Yes,34,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer,44.49,1512.45,No
+0931-ABCDE,Male,0,No,Yes,26,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,51.9,1341.6,Yes
+0932-ABCDE,Female,0,Yes,Yes,47,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card,64.91,3041.13,Yes
+0933-ABCDE,Male,0,Yes,Yes,5,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,One year,Yes,Electronic check,111.43,556.81,No
+0934-ABCDE,Male,0,No,Yes,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,108.84,2183.7,No
+0935-ABCDE,Female,0,Yes,No,6,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Credit card,27.28,162.76,Yes
+0936-ABCDE,Male,0,No,Yes,70,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer,31.51,2205.64,No
+0937-ABCDE,Female,0,No,No,59,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer,68.05,4022.81,Yes
+0938-ABCDE,Male,0,Yes,Yes,64,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,28.97,1847.71,No
+0939-ABCDE,Female,0,Yes,No,18,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Two year,No,Electronic check,52.98,946.51,No
+0940-ABCDE,Female,0,Yes,Yes,4,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,33.16,135.87,Yes
+0941-ABCDE,Female,1,Yes,Yes,17,No,No phone service,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer,82.17,1401.93,Yes
+0942-ABCDE,Male,0,No,Yes,14,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,113.67,1593.64,Yes
+0943-ABCDE,Female,0,No,Yes,13,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card,118.42,1539.71,Yes
+0944-ABCDE,Male,0,No,No,7,No,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card,55.96,394.62,Yes
+0945-ABCDE,Male,1,Yes,No,44,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer,78.45,3454.68,No
+0946-ABCDE,Male,0,No,Yes,15,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Credit card,104.3,1568.88,No
+0947-ABCDE,Male,0,Yes,Yes,19,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Bank transfer,30.05,571.34,Yes
+0948-ABCDE,Female,1,Yes,Yes,63,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,87.55,5514.64,Yes
+0949-ABCDE,Female,1,Yes,Yes,35,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,59.34,2066.93,Yes
+0950-ABCDE,Male,0,Yes,No,35,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,38.97,1365.76,No
+0951-ABCDE,Male,0,Yes,No,19,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,58.73,1113.1,Yes
+0952-ABCDE,Female,0,Yes,Yes,20,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer,25.88,511.64,Yes
+0953-ABCDE,Male,1,No,No,35,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card,88.14,3090.36,Yes
+0954-ABCDE,Female,0,Yes,Yes,32,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,43.65,1398.98,Yes
+0955-ABCDE,Male,0,No,No,48,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,One year,No,Mailed check,49.55,2377.82,Yes
+0956-ABCDE,Male,1,No,Yes,44,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Credit card,30.42,1337.36,No
+0957-ABCDE,Female,0,Yes,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,105.15,2531.52,Yes
+0958-ABCDE,Male,0,Yes,No,61,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Credit card,67.84,4131.52,No
+0959-ABCDE,Female,0,Yes,Yes,17,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,No,Electronic check,75.75,1279.55,No
+0960-ABCDE,Male,0,No,No,71,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card,75.48,5368.53,Yes
+0961-ABCDE,Male,0,Yes,Yes,50,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer,59.5,2972.47,Yes
+0962-ABCDE,Male,0,No,Yes,65,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Mailed check,37.6,2443.06,No
+0963-ABCDE,Female,0,Yes,Yes,32,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,93.14,2989.3,No
+0964-ABCDE,Male,0,Yes,No,36,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Credit card,31.02,1123.59,Yes
+0965-ABCDE,Male,1,No,No,13,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer,28.69,378.76,Yes
+0966-ABCDE,Male,0,No,No,70,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card,89.62,6274.86,Yes
+0967-ABCDE,Male,1,Yes,No,58,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,39.24,2271.74,Yes
+0968-ABCDE,Female,0,No,Yes,14,No,No phone service,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,49.08,686.93,Yes
+0969-ABCDE,Female,1,No,No,37,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Two year,No,Electronic check,66.01,2447.63,Yes
+0970-ABCDE,Male,0,No,Yes,68,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,No,Credit card,63.41,4314.51,No
+0971-ABCDE,Female,0,No,Yes,40,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Mailed check,89.46,3587.34,No
+0972-ABCDE,Male,0,No,Yes,59,Yes,Yes,DSL,No,No,No,Yes,No,No,One year,Yes,Mailed check,80.9,4767.63,No
+0973-ABCDE,Male,1,Yes,No,16,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card,83.01,1337.08,No
+0974-ABCDE,Male,0,Yes,No,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,90.01,5585.45,No
+0975-ABCDE,Female,0,No,Yes,4,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Mailed check,47.66,190.13,No
+0976-ABCDE,Female,0,Yes,Yes,45,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Credit card,50.64,2280.0,No
+0977-ABCDE,Female,1,Yes,No,28,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,62.27,1753.1,Yes
+0978-ABCDE,Female,0,No,Yes,66,No,No phone service,DSL,No,No,No,Yes,No,No,Two year,No,Credit card,49.15,3242.16,Yes
+0979-ABCDE,Female,0,Yes,No,31,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,One year,No,Electronic check,117.24,3640.15,No
+0980-ABCDE,Female,0,No,No,3,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,100.06,293.97,Yes
+0981-ABCDE,Female,1,No,Yes,8,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,No,Mailed check,34.8,279.54,Yes
+0982-ABCDE,Female,0,Yes,Yes,24,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Two year,Yes,Mailed check,18.81,447.73,Yes
+0983-ABCDE,Female,0,No,No,15,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,22.55,337.54,No
+0984-ABCDE,Male,0,No,No,43,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,42.78,1833.97,No
+0985-ABCDE,Female,0,No,Yes,31,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Two year,No,Mailed check,29.74,930.88,No
+0986-ABCDE,Female,0,No,No,45,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer,71.85,3243.06,No
+0987-ABCDE,Female,0,No,Yes,66,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,104.48,6889.44,No
+0988-ABCDE,Female,0,Yes,Yes,8,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,92.29,735.12,No
+0989-ABCDE,Female,0,Yes,No,71,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check,39.92,2843.45,No
+0990-ABCDE,Female,0,No,No,57,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,58.38,3332.14,Yes
+0991-ABCDE,Female,0,No,Yes,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card,69.29,2086.89,Yes
+0992-ABCDE,Female,0,Yes,No,18,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,99.68,1787.51,Yes
+0993-ABCDE,Female,0,No,Yes,69,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Two year,Yes,Electronic check,102.58,7073.46,No
+0994-ABCDE,Female,0,Yes,Yes,39,Yes,Yes,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Electronic check,109.68,4280.66,Yes
+0995-ABCDE,Female,0,No,Yes,60,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card,69.43,4157.7,No
+0996-ABCDE,Male,0,No,No,43,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card,88.02,3794.72,Yes
+0997-ABCDE,Male,0,No,Yes,45,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,29.49,1331.65,Yes
+0998-ABCDE,Female,0,No,Yes,23,Yes,No,DSL,No,Yes,No,No,No,No,Two year,Yes,Electronic check,75.06,1717.96,No
+0999-ABCDE,Female,0,No,Yes,69,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,No,Bank transfer,43.24,2978.54,No
+1000-ABCDE,Male,1,No,No,6,Yes,No,DSL,No,No,No,No,No,Yes,Two year,No,Credit card,61.64,363.7,Yes
